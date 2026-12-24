@@ -6,11 +6,12 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {
     rollupOptions: {
-      // /services/ and /demo/textile/ are plain HTML pages: no React is shipped to them.
+      // /services/ and /demo/ pages are plain HTML pages: no React is shipped to them.
       input: {
         main: 'index.html',
         services: 'services/index.html',
         textile: 'demo/textile/index.html',
+        export: 'demo/export/index.html',
       },
     },
   },

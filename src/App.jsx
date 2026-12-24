@@ -6,13 +6,11 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
-import InteractiveLab from './components/InteractiveLab';
+import BreakIt from './components/BreakIt';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import { useSound } from './hooks/useSound';
 
 export default function App() {
-  const { playChime, soundStatus } = useSound();
   const linkDialog = useRef(null);
   function showUnavailable(event) {
     event.preventDefault();
@@ -32,11 +30,11 @@ export default function App() {
         <Marquee />
         <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-12 md:py-16 flex flex-col gap-12 sm:gap-16 lg:gap-24">
           <Hero />
-          <About playChime={playChime} />
+          <About />
           <Skills />
           <Experience />
           <Projects />
-          <InteractiveLab playChime={playChime} soundStatus={soundStatus} />
+          <BreakIt />
           <Contact />
         </div>
       </main>

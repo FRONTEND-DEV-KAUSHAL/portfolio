@@ -47,7 +47,7 @@ export default function Header() {
           aria-current={active === 'home' ? 'location' : undefined}
           href="#"
         >
-          <div className="bg-surface-lime border-[2px] border-stroke-obsidian px-2 py-1 rounded shadow-[2px_2px_0px_#0B0F19] flex items-center transition-transform group-hover:-translate-y-0.5 group-hover:-translate-x-0.5 group-hover:shadow-[3px_3px_0px_#0B0F19] group-active:translate-x-0.5 group-active:translate-y-0.5 group-active:shadow-none">
+          <div className="bg-surface-lime border-[2px] border-stroke-obsidian px-2 py-1 rounded shadow-[2px_2px_0px_#0B0F19] hidden min-[360px]:flex items-center transition-transform group-hover:-translate-y-0.5 group-hover:-translate-x-0.5 group-hover:shadow-[3px_3px_0px_#0B0F19] group-active:translate-x-0.5 group-active:translate-y-0.5 group-active:shadow-none">
             <span className="font-label-code text-xs sm:text-label-code text-stroke-obsidian font-bold">
               KG//DEV
             </span>
@@ -98,11 +98,11 @@ export default function Header() {
           </a>
           <a
             className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
-            data-path="interactive-lab"
-            aria-current={active === 'interactive-lab' ? 'location' : undefined}
-            href="#interactive-lab"
+            data-path="break-it"
+            aria-current={active === 'break-it' ? 'location' : undefined}
+            href="#break-it"
           >
-            Lab
+            Play
           </a>
           <a
             className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
@@ -205,10 +205,10 @@ export default function Header() {
           </a>
           <a
             className="px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"
-            href="#interactive-lab"
+            href="#break-it"
             onClick={() => setMenuOpen((open) => !open)}
           >
-            LAB
+            PLAY
           </a>
           <a
             className="px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"

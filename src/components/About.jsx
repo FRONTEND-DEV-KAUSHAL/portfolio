@@ -1,6 +1,6 @@
-export default function About({ playChime }) {
+export default function About() {
   return (
-    <section className="w-full flex flex-col scroll-mt-24" id="about">
+    <section className="w-full flex flex-col scroll-mt-28" id="about">
       <div className="inline-flex items-center gap-2 bg-pure-white border-[3px] border-b-0 border-stroke-obsidian px-4 py-2 rounded-t-xl self-start z-10 -mb-[3px] shadow-[4px_0px_0px_#0B0F19]">
         <span
           aria-hidden="true"
@@ -47,14 +47,11 @@ export default function About({ playChime }) {
           </div>
 
           <div className="lg:col-span-3 flex flex-col gap-2.5 sm:gap-3 justify-center">
-            <button
-              className="w-full text-left group bg-surface-violet-dark text-pure-white border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#0B0F19] active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0px_#0B0F19] cursor-pointer transition-all font-bold"
-              onClick={() => playChime(150, 'Full Stack')}
-            >
+            <div className="w-full bg-surface-violet-dark text-pure-white border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between font-bold">
               <span className="flex items-center gap-2">
                 <span
                   aria-hidden="true"
-                  className="material-symbols-outlined text-[20px] text-surface-lime group-hover:rotate-12 transition-transform"
+                  className="material-symbols-outlined text-[20px] text-surface-lime"
                 >
                   skull
                 </span>
@@ -63,15 +60,12 @@ export default function About({ playChime }) {
               <span className="font-label-code text-xs bg-surface-lime text-stroke-obsidian px-1.5 py-0.5 rounded font-bold">
                 01
               </span>
-            </button>
-            <button
-              className="w-full text-left group bg-surface-coral-dark text-pure-white border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#0B0F19] active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0px_#0B0F19] cursor-pointer transition-all font-bold"
-              onClick={() => playChime(300, 'AI Integration')}
-            >
+            </div>
+            <div className="w-full bg-surface-coral-dark text-pure-white border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between font-bold">
               <span className="flex items-center gap-2">
                 <span
                   aria-hidden="true"
-                  className="material-symbols-outlined text-[20px] text-pure-white group-hover:scale-125 transition-transform"
+                  className="material-symbols-outlined text-[20px] text-pure-white"
                 >
                   electric_bolt
                 </span>
@@ -80,15 +74,12 @@ export default function About({ playChime }) {
               <span className="font-label-code text-xs bg-stroke-obsidian text-pure-white px-1.5 py-0.5 rounded font-bold">
                 02
               </span>
-            </button>
-            <button
-              className="w-full text-left group bg-surface-cyan text-stroke-obsidian border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#0B0F19] active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0px_#0B0F19] cursor-pointer transition-all font-bold"
-              onClick={() => playChime(520, 'Real-Time Apps')}
-            >
+            </div>
+            <div className="w-full bg-surface-cyan text-stroke-obsidian border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between font-bold">
               <span className="flex items-center gap-2">
                 <span
                   aria-hidden="true"
-                  className="material-symbols-outlined text-[20px] text-stroke-obsidian group-hover:rotate-45 transition-transform"
+                  className="material-symbols-outlined text-[20px] text-stroke-obsidian"
                 >
                   swords
                 </span>
@@ -97,15 +88,12 @@ export default function About({ playChime }) {
               <span className="font-label-code text-xs bg-pure-white text-stroke-obsidian px-1.5 py-0.5 rounded font-bold">
                 03
               </span>
-            </button>
-            <button
-              className="w-full text-left group bg-pure-white text-stroke-obsidian border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#0B0F19] active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0px_#0B0F19] cursor-pointer transition-all font-bold"
-              onClick={() => playChime(640, 'Secure Workflows')}
-            >
+            </div>
+            <div className="w-full bg-pure-white text-stroke-obsidian border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between font-bold">
               <span className="flex items-center gap-2">
                 <span
                   aria-hidden="true"
-                  className="material-symbols-outlined text-[20px] text-surface-violet group-hover:-rotate-12 transition-transform"
+                  className="material-symbols-outlined text-[20px] text-surface-violet"
                 >
                   palette
                 </span>
@@ -114,15 +102,12 @@ export default function About({ playChime }) {
               <span className="font-label-code text-xs bg-surface-violet text-pure-white px-1.5 py-0.5 rounded font-bold">
                 04
               </span>
-            </button>
-            <button
-              className="w-full text-left group bg-surface-violet text-pure-white border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#0B0F19] active:translate-x-1 active:translate-y-1 active:shadow-[1px_1px_0px_#0B0F19] cursor-pointer transition-all font-bold"
-              onClick={() => playChime(440, 'Product Ownership')}
-            >
+            </div>
+            <div className="w-full bg-surface-violet text-pure-white border-[3px] border-stroke-obsidian px-4 py-2.5 rounded-lg shadow-[3px_3px_0px_#0B0F19] font-headline-sm text-sm sm:text-base flex items-center justify-between font-bold">
               <span className="flex items-center gap-2">
                 <span
                   aria-hidden="true"
-                  className="material-symbols-outlined text-[20px] text-surface-lime group-hover:scale-110 transition-transform"
+                  className="material-symbols-outlined text-[20px] text-surface-lime"
                 >
                   equalizer
                 </span>
@@ -131,7 +116,7 @@ export default function About({ playChime }) {
               <span className="font-label-code text-xs bg-surface-lime text-stroke-obsidian px-1.5 py-0.5 rounded font-bold">
                 05
               </span>
-            </button>
+            </div>
           </div>
 
           <div className="lg:col-span-4 flex flex-col items-center justify-center pt-2 sm:pt-0">
@@ -141,7 +126,7 @@ export default function About({ playChime }) {
                 decoding="async"
                 className="w-full h-full object-cover rounded-full border-[3px] border-stroke-obsidian bg-stroke-obsidian"
                 alt="Kaushal Gohil - Full Stack Developer"
-                src="/images/kaushal.jpg"
+                src="/images/kaushal.webp"
               />
             </div>
             <div className="mt-4 bg-pure-white border-[2px] border-stroke-obsidian px-4 py-1 rounded-full shadow-[3px_3px_0px_#0B0F19] flex items-center gap-2 hover:-translate-y-0.5 hover:shadow-[4px_4px_0px_#0B0F19] transition-all">

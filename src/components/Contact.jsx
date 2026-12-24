@@ -20,7 +20,7 @@ export default function Contact() {
   }
   return (
     <section
-      className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start py-4 scroll-mt-24"
+      className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start py-4 scroll-mt-28"
       id="contact"
     >
       <div className="lg:col-span-6 flex flex-col gap-3 sm:gap-4">
@@ -30,7 +30,7 @@ export default function Contact() {
             COMMUNICATION LINK OPEN
           </span>
         </div>
-        <h2 className="font-display-hero text-4xl sm:text-6xl md:text-7xl lg:text-display-hero text-stroke-obsidian uppercase tracking-tighter leading-none break-words">
+        <h2 className="font-display-hero text-4xl sm:text-6xl md:text-7xl lg:text-5xl xl:text-6xl sm:font-extrabold text-stroke-obsidian uppercase tracking-tighter leading-none break-words">
           Excited to know more?
           <br />
           <span className="bg-surface-lime px-3 sm:px-4 py-1 rounded-lg border-[3px] sm:border-[4px] border-stroke-obsidian shadow-[4px_4px_0px_#0B0F19] inline-block mt-2 sm:mt-3 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#0B0F19] transition-all">
@@ -50,7 +50,7 @@ export default function Contact() {
               mail
             </span>
             <a
-              className="font-bold underline hover:text-surface-violet hover:bg-surface-lime transition-colors"
+              className="inline-block py-2 sm:py-0 font-bold underline hover:text-surface-violet hover:bg-surface-lime transition-colors"
               href="mailto:gohilkaushal16@gmail.com"
             >
               gohilkaushal16@gmail.com
@@ -65,7 +65,7 @@ export default function Contact() {
             </span>
             <a
               href="tel:+918799303752"
-              className="font-bold underline hover:text-surface-violet"
+              className="inline-block py-2 sm:py-0 font-bold underline hover:text-surface-violet"
             >
               (+91) 8799303752
             </a>
@@ -75,7 +75,7 @@ export default function Contact() {
               href="https://github.com/FRONTEND-DEV-KAUSHAL"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 bg-surface-lime text-stroke-obsidian border-[2px] border-stroke-obsidian px-3 py-1 rounded font-label-badge text-xs font-bold shadow-[2px_2px_0px_#0B0F19] hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#0B0F19] transition-all"
+              className="inline-flex items-center gap-1.5 bg-surface-lime text-stroke-obsidian border-[2px] border-stroke-obsidian px-3 py-1 min-h-10 sm:min-h-0 rounded font-label-badge text-xs font-bold shadow-[2px_2px_0px_#0B0F19] hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#0B0F19] transition-all"
             >
               GitHub ↗
             </a>
@@ -83,7 +83,7 @@ export default function Contact() {
               href="https://www.linkedin.com/in/kaushal-gohil-242362224/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 bg-pure-white text-stroke-obsidian border-[2px] border-stroke-obsidian px-3 py-1 rounded font-label-badge text-xs font-bold shadow-[2px_2px_0px_#0B0F19] hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#0B0F19] transition-all"
+              className="inline-flex items-center gap-1.5 bg-pure-white text-stroke-obsidian border-[2px] border-stroke-obsidian px-3 py-1 min-h-10 sm:min-h-0 rounded font-label-badge text-xs font-bold shadow-[2px_2px_0px_#0B0F19] hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#0B0F19] transition-all"
             >
               LinkedIn ↗
             </a>

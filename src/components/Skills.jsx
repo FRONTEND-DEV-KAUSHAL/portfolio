@@ -1,6 +1,6 @@
 export default function Skills() {
   return (
-    <section className="w-full flex flex-col scroll-mt-24" id="skills">
+    <section className="w-full flex flex-col scroll-mt-28" id="skills">
       <div className="inline-flex items-center gap-2 bg-pure-white border-[3px] border-b-0 border-stroke-obsidian px-4 py-2 rounded-t-xl self-start z-10 -mb-[3px] shadow-[4px_0px_0px_#0B0F19]">
         <span
           aria-hidden="true"

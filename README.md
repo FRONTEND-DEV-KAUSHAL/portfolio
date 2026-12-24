@@ -1,6 +1,6 @@
 # Kaushal's portfolio
 
-React + Tailwind CSS + Vite. The supplied single-page design is preserved in small section components, with React state for the mobile menu, project filters, dice, soundboard, and contact form.
+React + Tailwind CSS + Vite. The supplied single-page design is preserved in small section components, with React state for the mobile menu, project filters, the "Try to break it" traffic simulation, and contact form.
 
 ## Develop
 
@@ -24,7 +24,7 @@ Deploy `dist/` to any static host. No backend or routing configuration needed.
 
 - `src/components/`: page sections and their content.
 - `src/App.jsx`: section order and the unavailable-link dialog.
-- `src/hooks/`: dice and Web Audio interactions.
+- `src/hooks/`: the traffic simulation behind "Try to break it".
 - `src/styles.css`: custom styling, focus states, and motion.
 - `tailwind.config.js`: palette, typography, and spacing from the HTML.
 - `DESIGN.md`: original reference notes. The HTML's lime/violet palette takes precedence over the document's earlier yellow/lilac palette.

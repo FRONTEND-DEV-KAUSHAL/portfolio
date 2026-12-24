@@ -72,16 +72,8 @@ nav a[aria-current] {
   box-shadow: 2px 2px 0 #0b0f19;
   color: #0b0f19;
 }
-#dice-feedback {
-  height: auto;
-  min-height: 1.5rem;
-}
-#dice-display[aria-disabled='true'] {
-  transform: rotate(45deg) scale(0.9);
-}
 button:disabled {
-  cursor: wait;
-  opacity: 0.7;
+  cursor: default;
 }
 .link-dialog {
   max-width: min(440px, calc(100% - 32px));

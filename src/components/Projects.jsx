@@ -2,7 +2,7 @@ import { useState } from 'react';
 export default function Projects() {
   const [filter, setFilter] = useState('all');
   return (
-    <section className="w-full flex flex-col scroll-mt-24" id="projects">
+    <section className="w-full flex flex-col scroll-mt-28" id="projects">
       <div className="inline-flex items-center gap-2 bg-pure-white border-[3px] border-b-0 border-stroke-obsidian px-4 py-2 rounded-t-xl self-start z-10 -mb-[3px] shadow-[4px_0px_0px_#0B0F19]">
         <span
           aria-hidden="true"
@@ -35,7 +35,7 @@ export default function Projects() {
             id="filter-container"
           >
             <button
-              className={`project-filter-btn px-3 py-1 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] cursor-pointer font-bold transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'all' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
+              className={`project-filter-btn px-3 py-1 min-h-10 sm:min-h-0 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] cursor-pointer font-bold transition-all hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'all' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
               onClick={() => setFilter('all')}
               aria-pressed={filter === 'all'}
               data-filter="all"
@@ -43,7 +43,7 @@ export default function Projects() {
               ALL (4)
             </button>
             <button
-              className={`project-filter-btn px-3 py-1 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] hover:bg-surface-lime transition-all cursor-pointer font-bold hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'react' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
+              className={`project-filter-btn px-3 py-1 min-h-10 sm:min-h-0 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] hover:bg-surface-lime transition-all cursor-pointer font-bold hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'react' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
               onClick={() => setFilter('react')}
               aria-pressed={filter === 'react'}
               data-filter="react"
@@ -51,7 +51,7 @@ export default function Projects() {
               REACT
             </button>
             <button
-              className={`project-filter-btn px-3 py-1 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] hover:bg-surface-lime transition-all cursor-pointer font-bold hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'next' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
+              className={`project-filter-btn px-3 py-1 min-h-10 sm:min-h-0 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] hover:bg-surface-lime transition-all cursor-pointer font-bold hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'next' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
               onClick={() => setFilter('next')}
               aria-pressed={filter === 'next'}
               data-filter="next"
@@ -59,7 +59,7 @@ export default function Projects() {
               NEXT.JS
             </button>
             <button
-              className={`project-filter-btn px-3 py-1 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] hover:bg-surface-lime transition-all cursor-pointer font-bold hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'api' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
+              className={`project-filter-btn px-3 py-1 min-h-10 sm:min-h-0 text-stroke-obsidian border-[2px] border-stroke-obsidian rounded font-label-badge text-xs shadow-[2px_2px_0px_#0B0F19] hover:bg-surface-lime transition-all cursor-pointer font-bold hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 ${filter === 'api' ? 'bg-surface-lime' : 'bg-canvas-cream'}`}
               onClick={() => setFilter('api')}
               aria-pressed={filter === 'api'}
               data-filter="api"
@@ -99,7 +99,7 @@ export default function Projects() {
                   decoding="async"
                   className="w-full h-48 sm:h-64 md:h-72 lg:h-80 object-contain transition-transform duration-300"
                   alt="Voyager AI travel planning interface with personalized itineraries, local curation, and budget planning."
-                  src="/images/voyager-ai.png"
+                  src="/images/voyager-ai.webp"
                 />
               </div>
             </div>
@@ -114,7 +114,7 @@ export default function Projects() {
                     AI TRAVEL SAAS
                   </span>
                 </div>
-                <h4 className="font-display-hero text-2xl sm:text-headline-md md:text-headline-lg text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
+                <h4 className="font-display-hero text-xl min-[390px]:text-2xl sm:text-[2rem] md:text-[2.5rem] lg:text-2xl xl:text-[2rem] sm:font-extrabold text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
                   Voyager AI
                 </h4>
                 <div className="bg-pure-white border-[3px] border-stroke-obsidian rounded-lg p-3 sm:p-4 shadow-[3px_3px_0px_#0B0F19] mb-4">
@@ -150,7 +150,7 @@ export default function Projects() {
                       aria-hidden="true"
                       className="material-symbols-outlined text-[18px] sm:text-[20px] text-stroke-obsidian"
                     >
-                      code
+                      mail
                     </span>
                   </a>
                   <a
@@ -203,7 +203,7 @@ export default function Projects() {
                   decoding="async"
                   className="w-full h-48 sm:h-64 md:h-72 lg:h-80 object-contain transition-transform duration-300"
                   alt="PulseCheck.ai habit dashboard showing daily quests, Duo Aura Score, streaks, and overall XP."
-                  src="/images/pulsecheck-ai.png"
+                  src="/images/pulsecheck-ai.webp"
                 />
               </div>
             </div>
@@ -218,7 +218,7 @@ export default function Projects() {
                     AI HABIT TRACKER
                   </span>
                 </div>
-                <h4 className="font-display-hero text-2xl sm:text-headline-md md:text-headline-lg text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
+                <h4 className="font-display-hero text-xl min-[390px]:text-2xl sm:text-[2rem] md:text-[2.5rem] lg:text-2xl xl:text-[2rem] sm:font-extrabold text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
                   PulseCheck.ai
                 </h4>
                 <div className="bg-pure-white border-[3px] border-stroke-obsidian rounded-lg p-3 sm:p-4 shadow-[3px_3px_0px_#0B0F19] mb-4">
@@ -253,7 +253,7 @@ export default function Projects() {
                       aria-hidden="true"
                       className="material-symbols-outlined text-[18px] sm:text-[20px] text-stroke-obsidian"
                     >
-                      code
+                      mail
                     </span>
                   </a>
                   <a
@@ -304,7 +304,7 @@ export default function Projects() {
                   decoding="async"
                   className="w-full h-48 sm:h-64 md:h-72 lg:h-80 object-cover group-hover:scale-105 transition-transform duration-300"
                   alt="Confidential enterprise project - TNT Track & Trace Cash"
-                  src="/images/tnt-confidential.jpg"
+                  src="/images/tnt-confidential.webp"
                 />
               </div>
             </div>
@@ -319,16 +319,16 @@ export default function Projects() {
                     FINTECH
                   </span>
                 </div>
-                <h4 className="font-display-hero text-2xl sm:text-headline-md md:text-headline-lg text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
+                <h4 className="font-display-hero text-xl min-[390px]:text-2xl sm:text-[2rem] md:text-[2.5rem] lg:text-2xl xl:text-[2rem] sm:font-extrabold text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
                   TNT — Track & Trace Cash
                 </h4>
                 <div className="bg-pure-white border-[3px] border-stroke-obsidian rounded-lg p-3 sm:p-4 shadow-[3px_3px_0px_#0B0F19] mb-4">
                   <p className="font-body-md text-xs sm:text-body-md text-stroke-obsidian">
-                    At Appgambit, I am architecting secure, multi-step cash transfer
-                    workflows for enterprise clients. The application combines
-                    encryption, audit logs, role-based access, and MySQL
-                    database design to support high-volume financial transaction
-                    processing.
+                    At Appgambit, I am architecting secure, multi-step cash
+                    transfer workflows for enterprise clients. The application
+                    combines encryption, audit logs, role-based access, and
+                    MySQL database design to support high-volume financial
+                    transaction processing.
                   </p>
                 </div>
               </div>
@@ -355,7 +355,7 @@ export default function Projects() {
                       aria-hidden="true"
                       className="material-symbols-outlined text-[18px] sm:text-[20px] text-stroke-obsidian"
                     >
-                      code
+                      mail
                     </span>
                   </a>
                   <a
@@ -406,7 +406,7 @@ export default function Projects() {
                   decoding="async"
                   className="w-full h-48 sm:h-64 md:h-72 lg:h-80 object-contain transition-transform duration-300"
                   alt="QueryLens SQL Visualizer showing a SQL editor, execution results, and an interactive graph of table scans, joins, filters, results, and sorting."
-                  src="/images/sql-visualizer.png"
+                  src="/images/sql-visualizer.webp"
                 />
               </div>
             </div>
@@ -421,7 +421,7 @@ export default function Projects() {
                     DEVELOPER TOOL
                   </span>
                 </div>
-                <h4 className="font-display-hero text-2xl sm:text-headline-md md:text-headline-lg text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
+                <h4 className="font-display-hero text-xl min-[390px]:text-2xl sm:text-[2rem] md:text-[2.5rem] lg:text-2xl xl:text-[2rem] sm:font-extrabold text-stroke-obsidian uppercase leading-tight tracking-tight mb-3 break-words">
                   SQL Visualizer
                 </h4>
                 <div className="bg-pure-white border-[3px] border-stroke-obsidian rounded-lg p-3 sm:p-4 shadow-[3px_3px_0px_#0B0F19] mb-4">

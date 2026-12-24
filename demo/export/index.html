@@ -1,0 +1,1695 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      Sorvani Exports: sample export company website by Kaushal Gohil
+    </title>
+    <meta
+      name="description"
+      content="A sample website for an Indian spice and seed exporter. Choose a product, fill a container on screen and send one inquiry."
+    />
+    <meta name="robots" content="noindex" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://0xkaushal.dev/demo/export/" />
+    <meta
+      property="og:title"
+      content="Sample export company website by Kaushal Gohil"
+    />
+    <meta
+      property="og:description"
+      content="Choose a product, fill a container on screen and send one inquiry."
+    />
+    <meta
+      property="og:image"
+      content="https://0xkaushal.dev/images/services/export-desktop.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Sample website for a spice and seed exporter"
+    />
+    <meta name="theme-color" content="#00485c" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2300485c'/%3E%3Cpath d='M7 8v16M13 8v16M19 8v16M25 8v16' stroke='%23ffb81c' stroke-width='3'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;700&display=swap"
+    />
+    <style>
+      :root {
+        --paint: #00485c;
+        --paint-deep: #003443;
+        --ink: #10242b;
+        --soft: #47595f;
+        --line: #c3cfd0;
+        --pale: #e9f0ef;
+        --turmeric: #ffb81c;
+        --side: clamp(18px, 5vw, 88px);
+        --head: 'Sofia Sans Extra Condensed', 'Arial Narrow', sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 84px;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        font:
+          400 18px/1.5 'Sofia Sans',
+          system-ui,
+          sans-serif;
+        color: var(--ink);
+        background: #fff;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--head);
+        font-weight: 800;
+        line-height: 0.95;
+        text-wrap: balance;
+      }
+      h2 {
+        font-size: clamp(44px, 6vw, 84px);
+      }
+      a {
+        color: inherit;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+        color: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      canvas {
+        display: block;
+      }
+      :focus-visible {
+        outline: 3px solid #d2510e;
+        outline-offset: 3px;
+      }
+      .skip {
+        position: absolute;
+        left: -999px;
+      }
+      .skip:focus {
+        left: 12px;
+        top: 12px;
+        z-index: 20;
+        background: #fff;
+        padding: 12px;
+      }
+
+      .sample {
+        background: var(--ink);
+        color: #fff;
+        font-size: 15px;
+        text-align: center;
+        padding: 8px var(--side);
+      }
+      .sample a {
+        color: var(--turmeric);
+        display: inline-block;
+        padding: 3px 4px;
+      }
+
+      .top {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        padding: 0 var(--side);
+        min-height: 68px;
+      }
+      .brand {
+        font: 800 32px/1 var(--head);
+        color: var(--paint);
+        text-decoration: none;
+        margin-right: auto;
+        padding: 8px 0;
+      }
+      .top nav {
+        display: flex;
+        gap: 26px;
+      }
+      .top nav a {
+        text-decoration: none;
+        font-weight: 500;
+        padding: 10px 0;
+      }
+      .top nav a:hover {
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 52px;
+        padding: 10px 24px;
+        border: 2px solid transparent;
+        border-radius: 3px;
+        font-weight: 700;
+        text-decoration: none;
+        text-align: center;
+        transition: background-color 0.15s;
+      }
+      .btn.gold {
+        background: var(--turmeric);
+        color: var(--ink);
+      }
+      .btn.gold:hover {
+        background: #ffcb55;
+      }
+      .btn.line {
+        border-color: currentColor;
+        background: transparent;
+      }
+      .btn.line:hover {
+        background: #ffffff22;
+      }
+      .btn.paint {
+        background: var(--paint);
+        color: #fff;
+      }
+      .btn.paint:hover {
+        background: var(--paint-deep);
+      }
+      .top .btn {
+        min-height: 46px;
+        padding: 6px 18px;
+      }
+
+      /* the painted, corrugated side of a container */
+      .steel {
+        color: #fff;
+        background: repeating-linear-gradient(
+            90deg,
+            #0000 0 26px,
+            #0000002e 29px 33px,
+            #0000001f 36px 54px,
+            #ffffff12 57px 59px,
+            #0000 63px
+          )
+          var(--paint);
+      }
+
+      .hero {
+        position: relative;
+        min-height: min(780px, calc(100svh - 110px));
+        display: flex;
+        align-items: flex-end;
+        background: #4d3516;
+        overflow: hidden;
+      }
+      .hero canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .hero .steel {
+        position: relative;
+        width: min(760px, 58%);
+        padding: clamp(28px, 4vw, 60px) clamp(28px, 4vw, 60px)
+          clamp(28px, 4vw, 60px) var(--side);
+        box-shadow: 0 0 50px #1a0e00a6;
+      }
+      h1 {
+        font-size: clamp(58px, 7.6vw, 124px);
+        line-height: 0.86;
+      }
+      .hero p {
+        font-size: clamp(18px, 1.5vw, 21px);
+        max-width: 33em;
+        margin: 22px 0 28px;
+      }
+      .acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      section {
+        padding: clamp(64px, 8vw, 124px) var(--side);
+      }
+      .lead {
+        font-size: clamp(18px, 1.6vw, 21px);
+        color: var(--soft);
+        max-width: 36em;
+        margin-top: 16px;
+      }
+
+      .goods {
+        display: grid;
+        grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.6fr);
+        gap: clamp(28px, 5vw, 80px);
+        margin-top: clamp(32px, 4vw, 56px);
+      }
+      .names {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .names button {
+        background: none;
+        border: 0;
+        padding: 7px 0;
+        font: 800 clamp(38px, 4.1vw, 62px)/1 var(--head);
+        color: #6d7f84;
+        text-align: left;
+      }
+      .names button:hover {
+        color: var(--ink);
+      }
+      .names button[aria-selected='true'] {
+        color: var(--paint);
+        text-decoration: underline;
+        text-decoration-color: var(--turmeric);
+        text-decoration-thickness: 7px;
+        text-underline-offset: 7px;
+      }
+      .bed {
+        width: 100%;
+        height: clamp(230px, 32vw, 440px);
+        background: #4d3516;
+      }
+      .item h3 {
+        font-size: clamp(36px, 3.6vw, 52px);
+        margin-top: 26px;
+      }
+      .item > div > p {
+        margin-top: 10px;
+        max-width: 40em;
+      }
+      .spec {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px 28px;
+        margin: 24px 0 28px;
+        padding-top: 22px;
+        border-top: 2px solid var(--ink);
+      }
+      .spec dt {
+        font-size: 15px;
+        color: var(--soft);
+      }
+      .spec dd {
+        margin: 0;
+        font-weight: 700;
+      }
+
+      .plan {
+        background: var(--pale);
+      }
+      .load {
+        display: grid;
+        grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+        gap: clamp(28px, 4vw, 72px);
+        align-items: center;
+        margin-top: 32px;
+      }
+      .load canvas {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+      }
+      .field {
+        margin-bottom: 20px;
+        min-width: 0;
+      }
+      .field > label,
+      .field > span {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 7px;
+      }
+      select,
+      input[type='text'] {
+        width: 100%;
+        min-height: 50px;
+        padding: 8px 14px;
+        border: 2px solid #72868b;
+        border-radius: 3px;
+        background: #fff;
+      }
+      .pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .pick {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        border: 2px solid var(--paint);
+        border-radius: 3px;
+        background: #fff;
+      }
+      .pick label {
+        position: relative;
+        min-height: 46px;
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .pick input {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        width: 100%;
+        height: 100%;
+        cursor: pointer;
+      }
+      .pick label:has(:checked) {
+        background: var(--paint);
+        color: #fff;
+      }
+      .pick label:has(:focus-visible) {
+        outline: 3px solid #d2510e;
+        outline-offset: 3px;
+      }
+      .field output {
+        float: right;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+      input[type='range'] {
+        width: 100%;
+        height: 44px;
+        accent-color: var(--paint);
+        cursor: pointer;
+      }
+      .result {
+        border-top: 2px solid var(--ink);
+        padding-top: 16px;
+      }
+      .result strong {
+        display: block;
+        font: 800 clamp(38px, 3.6vw, 52px)/1 var(--head);
+      }
+      .result p {
+        margin: 8px 0 18px;
+        min-height: 3em;
+      }
+      .note {
+        font-size: 15px;
+        color: var(--soft);
+      }
+
+      .ports {
+        list-style: none;
+        padding: 0;
+        margin-top: 36px;
+      }
+      .ports button {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 230px minmax(0, 1fr);
+        align-items: center;
+        gap: 20px;
+        min-height: 62px;
+        padding: 6px 0;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+        background: none;
+        text-align: left;
+      }
+      .ports b {
+        font: 800 30px/1 var(--head);
+      }
+      .sea {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .sea i {
+        flex: none;
+        height: 14px;
+        width: calc((100% - 92px) * var(--d));
+        background: #9fb6bb;
+        transition: background-color 0.15s;
+      }
+      .ports button:hover i {
+        background: #5f8590;
+      }
+      .ports [aria-pressed='true'] i {
+        background: var(--turmeric);
+      }
+      .ports [aria-pressed='true'] b {
+        color: var(--paint);
+      }
+      .sea span {
+        white-space: nowrap;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .steps.steel {
+        background: repeating-linear-gradient(
+            90deg,
+            #0000 0 30px,
+            #00000024 34px 62px,
+            #0000 66px
+          )
+          var(--paint);
+      }
+      .steps {
+        padding-block: clamp(64px, 7vw, 108px);
+      }
+      .steps ol {
+        list-style: none;
+        padding: 0;
+        margin-top: 44px;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 32px;
+      }
+      .steps li {
+        border-top: 5px solid var(--turmeric);
+        padding-top: 16px;
+      }
+      .steps h3 {
+        font-size: 32px;
+      }
+      .steps li p {
+        margin-top: 8px;
+      }
+      .steps li span {
+        display: block;
+        margin-top: 10px;
+        font-weight: 700;
+        color: var(--turmeric);
+      }
+
+      .papers {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+        gap: clamp(28px, 5vw, 80px);
+      }
+      .papers ul {
+        list-style: none;
+        padding: 0;
+        columns: 2;
+        column-gap: 40px;
+      }
+      .papers li {
+        break-inside: avoid;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--line);
+        font-weight: 500;
+      }
+
+      .ask {
+        background: var(--turmeric);
+      }
+      .ask .lead {
+        color: var(--ink);
+      }
+      .ask form {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        gap: clamp(28px, 5vw, 80px);
+        margin-top: 36px;
+      }
+      .ask select,
+      .ask input[type='text'] {
+        border-color: var(--ink);
+      }
+      .letter {
+        background: #fff;
+        padding: clamp(22px, 2.6vw, 38px);
+        align-self: start;
+      }
+      .letter pre {
+        font: inherit;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        min-height: 13.5em;
+      }
+      .letter .btn {
+        width: 100%;
+        margin-top: 12px;
+      }
+      .letter .line:hover {
+        background: var(--pale);
+      }
+      .err {
+        color: #a3200d;
+        background: #fff;
+        font-weight: 700;
+        margin-top: 6px;
+        padding: 4px 10px;
+      }
+      .err:empty {
+        display: none;
+      }
+      .letter .note {
+        margin-top: 14px;
+      }
+
+      footer {
+        background: var(--ink);
+        color: #fff;
+        padding: 40px var(--side);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px 32px;
+      }
+      footer a {
+        display: inline-block;
+        padding: 4px 0;
+      }
+      .bar {
+        display: none;
+      }
+
+      @media (max-width: 1000px) {
+        .top nav {
+          display: none;
+        }
+        .steps ol {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .load,
+        .papers,
+        .ask form {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+      @media (max-width: 760px) {
+        body {
+          font-size: 17px;
+          padding-bottom: calc(66px + env(safe-area-inset-bottom));
+        }
+        .hero {
+          min-height: 0;
+          padding-top: 27svh;
+        }
+        .hero .steel {
+          width: 100%;
+          padding: 28px var(--side) 32px;
+        }
+        .acts .btn {
+          flex: 1 1 100%;
+        }
+        .goods {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .names {
+          flex-flow: row wrap;
+          gap: 2px 20px;
+        }
+        .names button {
+          font-size: 34px;
+          min-height: 46px;
+        }
+        .names button[aria-selected='true'] {
+          text-decoration-thickness: 5px;
+        }
+        .spec {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .load {
+          margin-top: 20px;
+        }
+        .load canvas {
+          margin-inline: -8px;
+          width: calc(100% + 16px);
+        }
+        .ports button {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 7px;
+          padding: 12px 0;
+        }
+        .top .btn {
+          display: none;
+        }
+        footer {
+          flex-direction: column;
+        }
+        .bar {
+          position: fixed;
+          inset: auto 0 0;
+          z-index: 9;
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          padding: 8px var(--side) calc(8px + env(safe-area-inset-bottom));
+          background: var(--ink);
+          color: #fff;
+        }
+        .bar span {
+          flex: 1;
+          min-width: 0;
+          font-size: 15px;
+          line-height: 1.25;
+        }
+        .bar .btn {
+          min-height: 48px;
+          padding: 6px 18px;
+        }
+      }
+      @media (max-width: 480px) {
+        .ask .pair {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 0;
+        }
+        .steps ol {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 26px;
+        }
+        .papers ul {
+          columns: 1;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#products">Skip to products</a>
+    <p class="sample">
+      This is a sample website. The company is made up.
+      <a href="/services/">Get one for your business</a>
+    </p>
+    <header class="top">
+      <a class="brand" href="#top">Sorvani Exports</a>
+      <nav aria-label="Main">
+        <a href="#products">Products</a><a href="#container">Fill a container</a
+        ><a href="#ports">Sailing times</a><a href="#order">How we ship</a>
+      </nav>
+      <a class="btn gold" href="#inquiry">Get a price</a>
+    </header>
+
+    <main id="top">
+      <div class="hero" id="hero">
+        <canvas id="hero-bed" aria-hidden="true"></canvas>
+        <canvas id="hero-loose" aria-hidden="true"></canvas>
+        <div class="steel">
+          <h1>Indian spices and seeds, by the container</h1>
+          <p>
+            Cleaned, tested and packed in Gujarat. Loaded at Mundra port for
+            buyers around the world.
+          </p>
+          <div class="acts">
+            <a class="btn gold" href="#container">Fill a container</a>
+            <a class="btn line" href="#products">See products</a>
+          </div>
+        </div>
+      </div>
+
+      <section id="products">
+        <h2>What we load</h2>
+        <div class="goods">
+          <div
+            class="names"
+            id="names"
+            role="tablist"
+            aria-label="Products"
+          ></div>
+          <div class="item" id="item" role="tabpanel" aria-labelledby="t-cumin">
+            <canvas class="bed" id="bed" aria-hidden="true"></canvas>
+            <div>
+              <h3 id="i-name"></h3>
+              <p id="i-text"></p>
+              <dl class="spec" id="i-spec"></dl>
+              <div class="acts">
+                <a class="btn paint" id="i-fill" href="#container"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="plan" id="container">
+        <h2>Fill a container</h2>
+        <p class="lead">
+          Freight costs almost the same for a half-empty container. Set your
+          quantity and see how well it fits.
+        </p>
+        <div class="load">
+          <canvas
+            id="box"
+            role="img"
+            aria-label="Container filling with bags"
+          ></canvas>
+          <div>
+            <div class="field">
+              <label for="c-product">Product</label>
+              <select id="c-product" data-k="product"></select>
+            </div>
+            <div class="pair">
+              <div class="field" role="radiogroup" aria-labelledby="l-size">
+                <span id="l-size">Container</span>
+                <div class="pick">
+                  <label
+                    ><input type="radio" name="size" value="20" checked />20
+                    ft</label
+                  >
+                  <label
+                    ><input type="radio" name="size" value="40" />40 ft</label
+                  >
+                </div>
+              </div>
+              <div class="field" role="radiogroup" aria-labelledby="l-bag">
+                <span id="l-bag">Bags</span>
+                <div class="pick">
+                  <label
+                    ><input type="radio" name="bag" value="25" checked />25
+                    kg</label
+                  >
+                  <label
+                    ><input type="radio" name="bag" value="50" />50 kg</label
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <label for="tonnes"
+                >Quantity <output id="t-out" for="tonnes"></output
+              ></label>
+              <input id="tonnes" type="range" min="1" max="60" step="1" />
+            </div>
+            <div class="result" aria-live="polite">
+              <strong id="r-head"></strong>
+              <p id="r-text"></p>
+            </div>
+            <div class="acts">
+              <button class="btn paint" type="button" id="r-fill"></button>
+              <a class="btn line" href="#inquiry">Ask for this price</a>
+            </div>
+            <p class="note" style="margin-top: 16px">
+              These are estimates. Exact loading is confirmed before booking.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="ports">
+        <h2>Days at sea from Mundra</h2>
+        <p class="lead">
+          Choose your port and we add it to your inquiry. Times are typical and
+          depend on the shipping line.
+        </p>
+        <ul class="ports" id="port-list"></ul>
+      </section>
+
+      <section class="steel steps" id="order">
+        <h2>From sample to sailing</h2>
+        <ol>
+          <li>
+            <h3>Sample</h3>
+            <p>We courier you a sample from the lot we plan to ship.</p>
+            <span>3 to 6 days</span>
+          </li>
+          <li>
+            <h3>Contract</h3>
+            <p>Price, quality, payment terms and shipping date in writing.</p>
+            <span>1 to 2 days</span>
+          </li>
+          <li>
+            <h3>Cleaning and packing</h3>
+            <p>
+              Machine cleaned, lab tested and packed under your brand or ours.
+            </p>
+            <span>7 to 10 days</span>
+          </li>
+          <li>
+            <h3>Loading</h3>
+            <p>
+              You get photos of the empty container, the loading and the seal.
+            </p>
+            <span>1 day</span>
+          </li>
+          <li>
+            <h3>Customs and sailing</h3>
+            <p>We clear it at Mundra and send you the tracking number.</p>
+            <span>3 to 5 days</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="papers">
+        <div>
+          <h2>Papers your customs will ask for</h2>
+          <p class="lead">
+            We send drafts for you to check before the ship sails, so nothing
+            gets stuck at your port.
+          </p>
+        </div>
+        <ul>
+          <li>Commercial invoice</li>
+          <li>Packing list</li>
+          <li>Bill of lading</li>
+          <li>Certificate of origin</li>
+          <li>Phytosanitary certificate</li>
+          <li>Fumigation certificate</li>
+          <li>Lab test report</li>
+          <li>Insurance, on CIF orders</li>
+        </ul>
+      </section>
+
+      <section class="ask" id="inquiry">
+        <h2>Get a price</h2>
+        <p class="lead">Your choices from this page are already filled in.</p>
+        <form id="form" novalidate>
+          <div>
+            <div class="pair">
+              <div class="field">
+                <label for="f-product">Product</label
+                ><select id="f-product" data-k="product"></select>
+              </div>
+              <div class="field">
+                <label for="f-port">Your port</label
+                ><select id="f-port" data-k="port"></select>
+              </div>
+            </div>
+            <div class="field" role="radiogroup" aria-labelledby="l-terms">
+              <span id="l-terms">Price should include</span>
+              <div class="pick">
+                <label
+                  ><input
+                    type="radio"
+                    name="terms"
+                    value="CIF"
+                    checked
+                  />Freight (CIF)</label
+                >
+                <label
+                  ><input type="radio" name="terms" value="FOB" />Goods only
+                  (FOB)</label
+                >
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input
+                type="text"
+                id="f-name"
+                data-k="name"
+                autocomplete="name"
+                aria-describedby="e-name"
+              />
+              <p class="err" id="e-name" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-firm">Company and country</label>
+              <input
+                type="text"
+                id="f-firm"
+                data-k="firm"
+                autocomplete="organization"
+              />
+            </div>
+          </div>
+          <div class="letter">
+            <pre id="msg"></pre>
+            <button class="btn paint" type="submit">Send on WhatsApp</button>
+            <button class="btn line" type="button" id="copy">
+              Copy for email
+            </button>
+            <p class="note">
+              On this sample site, the message goes to Kaushal Gohil, who built
+              it.
+            </p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Sorvani Exports is a made-up company. All details here are samples.</p>
+      <p>Website by <a href="/services/">Kaushal Gohil</a></p>
+    </footer>
+    <div class="bar">
+      <span id="bar-text"></span
+      ><a class="btn gold" href="#inquiry">Get a price</a>
+    </div>
+
+    <script>
+      (() => {
+        const WHATSAPP = '918799303752';
+        const $ = (id) => document.getElementById(id);
+        const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // density: tonnes per cubic metre once bagged
+        const GOODS = {
+          cumin: {
+            name: 'Cumin seeds',
+            density: 0.45,
+            rgb: [196, 150, 86],
+            len: 66,
+            area: 0.15,
+            text: 'Bold, greenish-brown seed with a strong aroma. Sorted by machine and packed soon after harvest.',
+            spec: {
+              Purity: '99%',
+              Moisture: '8% max',
+              Harvest: 'February to April',
+              Origin: 'Unjha, Gujarat',
+              'HS code': '0909.31',
+              'Minimum order': '5 tonnes',
+            },
+          },
+          sesame: {
+            name: 'White sesame',
+            density: 0.61,
+            rgb: [236, 222, 184],
+            len: 38,
+            area: 0.5,
+            text: 'Clean white seed for bakeries, tahini and oil. Available natural or hulled.',
+            spec: {
+              Purity: '99.95%',
+              Moisture: '6% max',
+              Harvest: 'October to December',
+              Origin: 'Saurashtra, Gujarat',
+              'HS code': '1207.40',
+              'Minimum order': '5 tonnes',
+            },
+          },
+          groundnut: {
+            name: 'Groundnut kernels',
+            density: 0.62,
+            rgb: [190, 98, 66],
+            len: 74,
+            area: 0.55,
+            text: 'Bold and Java kernels for roasting, peanut butter and snacks. Counted, sorted and vacuum packed if you need it.',
+            spec: {
+              Count: '40/50 to 80/90',
+              Moisture: '7% max',
+              Harvest: 'October to December',
+              Origin: 'Junagadh, Gujarat',
+              'HS code': '1202.42',
+              'Minimum order': '10 tonnes',
+            },
+          },
+          coriander: {
+            name: 'Coriander seeds',
+            density: 0.36,
+            rgb: [189, 148, 84],
+            len: 42,
+            area: 0.7,
+            text: 'Round golden seed, whole or split. A light product, so it fills a container before it gets heavy.',
+            spec: {
+              Purity: '99%',
+              Moisture: '9% max',
+              Harvest: 'February to March',
+              Origin: 'Gondal, Gujarat',
+              'HS code': '0909.21',
+              'Minimum order': '5 tonnes',
+            },
+          },
+          fennel: {
+            name: 'Fennel seeds',
+            density: 0.4,
+            rgb: [176, 182, 98],
+            len: 78,
+            area: 0.19,
+            text: 'Sweet green fennel for tea, seasoning and after-meal mixes. Graded by colour.',
+            spec: {
+              Purity: '99%',
+              Moisture: '9% max',
+              Harvest: 'March to April',
+              Origin: 'North Gujarat',
+              'HS code': '0909.61',
+              'Minimum order': '5 tonnes',
+            },
+          },
+          mustard: {
+            name: 'Black mustard',
+            density: 0.66,
+            rgb: [92, 58, 44],
+            len: 27,
+            area: 0.75,
+            text: 'Small, dark and sharp. Used for tempering, pickles and oil.',
+            spec: {
+              Purity: '99%',
+              Moisture: '7% max',
+              Harvest: 'February to March',
+              Origin: 'Banaskantha, Gujarat',
+              'HS code': '1207.50',
+              'Minimum order': '10 tonnes',
+            },
+          },
+        };
+        const PORTS = [
+          ['Jebel Ali, UAE', 5],
+          ['Singapore', 12],
+          ['Ho Chi Minh City, Vietnam', 18],
+          ['Rotterdam, Netherlands', 28],
+          ['New York, USA', 35],
+          ['Santos, Brazil', 40],
+        ];
+        const BOX = {
+          20: { length: 5.9, volume: 33, limit: 21, columns: 8 },
+          40: { length: 12, volume: 67, limit: 26.5, columns: 16 },
+        };
+
+        const order = {
+          product: 'cumin',
+          size: 20,
+          bag: 25,
+          tonnes: 9,
+          port: PORTS[3][0],
+          terms: 'CIF',
+          name: '',
+          firm: '',
+        };
+
+        /* ---------- seeds: each one is shaded pixel by pixel, then scattered ---------- */
+        function shape(kind, u, v) {
+          // returns [half width, distance from the middle, ridge pattern]
+          if (Math.abs(u) >= 1) return null;
+          let w,
+            c = v,
+            ridge = 0,
+            bump = 0;
+          if (kind === 'cumin' || kind === 'fennel') {
+            const wide = kind === 'cumin' ? 0.2 : 0.23;
+            c = v - 0.13 * (u * u - 0.35);
+            w = wide * Math.pow(1 - Math.pow(Math.abs(u), 2.2), 0.75);
+            ridge = Math.cos((c / w) * 8.5);
+            bump = 0.02;
+          } else if (kind === 'sesame') {
+            w = 0.52 * Math.sqrt(1 - u * u) * (1 - 0.4 * u);
+          } else if (kind === 'groundnut') {
+            w = 0.6 * Math.pow(1 - Math.pow(Math.abs(u), 2.3), 0.55);
+            ridge = Math.sin((c / w) * 7 + Math.sin(u * 5)) * 0.5;
+            bump = 0.006;
+          } else {
+            w = 0.95 * Math.sqrt(1 - u * u);
+            if (kind === 'coriander') {
+              ridge = Math.cos((c / w) * 13);
+              bump = 0.028;
+            }
+          }
+          const q = c / w;
+          return Math.abs(q) < 1 ? [w, q, ridge, bump] : null;
+        }
+        const cache = {};
+        function sprites(kind, len) {
+          const key = kind + len;
+          if (cache[key]) return cache[key];
+          const { rgb } = GOODS[kind];
+          const R = len / 2,
+            S = Math.ceil(len + 4),
+            set = [];
+          for (let n = 0; n < 30; n++) {
+            const a = (n / 30) * Math.PI * 2,
+              cos = Math.cos(a),
+              sin = Math.sin(a);
+            const tone = 0.84 + Math.random() * 0.3,
+              warm = (Math.random() - 0.5) * 16;
+            const H = new Float32Array(S * S),
+              A = new Float32Array(S * S),
+              G = new Float32Array(S * S);
+            for (let y = 0; y < S; y++)
+              for (let x = 0; x < S; x++) {
+                const px = (x - S / 2) / R,
+                  py = (y - S / 2) / R;
+                const s = shape(
+                  kind,
+                  px * cos + py * sin,
+                  -px * sin + py * cos,
+                );
+                if (!s) continue;
+                const i = y * S + x,
+                  [w, q, ridge, bump] = s;
+                H[i] = (w * Math.sqrt(1 - q * q) + ridge * bump) * R;
+                A[i] = Math.min(1, (1 - Math.abs(q)) * w * R * 0.9);
+                G[i] = ridge;
+              }
+            const c = document.createElement('canvas');
+            c.width = c.height = S;
+            const g = c.getContext('2d'),
+              img = g.createImageData(S, S);
+            for (let y = 1; y < S - 1; y++)
+              for (let x = 1; x < S - 1; x++) {
+                const i = y * S + x;
+                if (!A[i]) continue;
+                const dx = (H[i + 1] - H[i - 1]) / 2,
+                  dy = (H[i + S] - H[i - S]) / 2;
+                const l = Math.hypot(dx, dy, 1),
+                  lit = Math.max(0, (dx * 0.45 + dy * 0.6 + 0.66) / l);
+                const shine =
+                  Math.pow(lit, kind === 'mustard' ? 26 : 14) *
+                  (kind === 'mustard' ? 95 : 42);
+                const m =
+                  (kind === 'sesame' ? 0.56 + 0.52 * lit : 0.34 + 0.84 * lit) *
+                  tone *
+                  (0.92 + 0.1 * G[i]);
+                img.data[i * 4] = rgb[0] * m + shine + warm;
+                img.data[i * 4 + 1] = rgb[1] * m + shine;
+                img.data[i * 4 + 2] = rgb[2] * m + shine * 0.8 - warm * 0.4;
+                img.data[i * 4 + 3] = A[i] * 255;
+              }
+            g.putImageData(img, 0, 0);
+            const o = document.createElement('canvas'),
+              pad = 10;
+            o.width = o.height = S + pad * 2;
+            const k = o.getContext('2d');
+            k.shadowColor = 'rgba(24,12,0,.75)';
+            k.shadowBlur = 6;
+            k.shadowOffsetX = 2;
+            k.shadowOffsetY = 4;
+            k.drawImage(c, pad, pad);
+            set.push(o);
+          }
+          return (cache[key] = set);
+        }
+        const ratio = Math.min(window.devicePixelRatio || 1, 1.5);
+        const seedLength = (kind) =>
+          Math.round(GOODS[kind].len * ratio * (innerWidth < 760 ? 0.8 : 1));
+
+        function makeBed(canvas, ready) {
+          let frame = 0,
+            kind = 'cumin';
+          const ctx = canvas.getContext('2d');
+          function pour(next, instant) {
+            kind = next;
+            cancelAnimationFrame(frame);
+            const { width: W, height: H } = canvas,
+              len = seedLength(kind),
+              set = sprites(kind, len);
+            const total = Math.ceil(
+              ((W * H) / (len * len * GOODS[kind].area)) * 4.2,
+            );
+            const layer = Math.ceil(total / 3),
+              start = performance.now();
+            let n = 0;
+            (function add() {
+              // Paced by the clock, so slow phones finish just as quickly.
+              const part =
+                instant || still ? 1 : 0.06 + (performance.now() - start) / 550;
+              const target = Math.min(total, Math.ceil(total * part));
+              for (; n < target; n++) {
+                if (n % layer === 0) {
+                  ctx.fillStyle = n ? 'rgba(52,30,8,.26)' : 'rgba(58,36,12,.8)';
+                  ctx.fillRect(0, 0, W, H);
+                }
+                const s = set[(Math.random() * set.length) | 0];
+                ctx.drawImage(
+                  s,
+                  Math.random() * (W + len) - len / 2 - s.width / 2,
+                  Math.random() * (H + len) - len / 2 - s.height / 2,
+                );
+              }
+              if (n < total) frame = requestAnimationFrame(add);
+            })();
+          }
+          let lastW = 0,
+            lastH = 0;
+          new ResizeObserver(() => {
+            const w = Math.round(canvas.clientWidth * ratio),
+              h = Math.round(canvas.clientHeight * ratio);
+            if (!w || !h || (w === lastW && Math.abs(h - lastH) < 2)) return;
+            const first = !lastW;
+            canvas.width = lastW = w;
+            canvas.height = lastH = h;
+            pour(kind, ready || !first);
+          }).observe(canvas);
+          return pour;
+        }
+        makeBed($('hero-bed'), true);
+        const pourItem = makeBed($('bed'));
+
+        // Loose seeds on top of the hero that move away from the pointer.
+        (() => {
+          const canvas = $('hero-loose'),
+            ctx = canvas.getContext('2d');
+          if (still) return;
+          let seeds = [],
+            frame = 0,
+            set = [],
+            hand = null;
+          function paint() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (const s of seeds) {
+              const i = set[s.a];
+              ctx.drawImage(i, s.x - i.width / 2, s.y - i.height / 2);
+            }
+          }
+          function move() {
+            let busy = false;
+            const reach = 95 * ratio;
+            for (const s of seeds) {
+              if (hand) {
+                const dx = s.x - hand.x,
+                  dy = s.y - hand.y,
+                  d = Math.hypot(dx, dy) || 1;
+                if (d < reach) {
+                  const f = ((reach - d) / reach) * 5;
+                  s.vx += (dx / d) * f;
+                  s.vy += (dy / d) * f;
+                  s.a = (s.a + 1) % set.length;
+                }
+              }
+              s.x += s.vx;
+              s.y += s.vy;
+              s.vx *= 0.82;
+              s.vy *= 0.82;
+              if (Math.abs(s.vx) + Math.abs(s.vy) > 0.1) busy = true;
+            }
+            hand = null;
+            paint();
+            frame = busy ? requestAnimationFrame(move) : 0;
+          }
+          let lastW = 0;
+          new ResizeObserver(() => {
+            const w = Math.round(canvas.clientWidth * ratio),
+              h = Math.round(canvas.clientHeight * ratio);
+            if (!w || (w === lastW && Math.abs(canvas.height - h) < 2)) return;
+            lastW = canvas.width = w;
+            canvas.height = h;
+            const len = seedLength('cumin');
+            set = sprites('cumin', len);
+            seeds = Array.from(
+              { length: Math.ceil((w * h) / (len * len * 0.4)) },
+              () => ({
+                x: Math.random() * w,
+                y: Math.random() * h,
+                vx: 0,
+                vy: 0,
+                a: (Math.random() * set.length) | 0,
+              }),
+            );
+            paint();
+          }).observe(canvas);
+          $('hero').addEventListener('pointermove', (e) => {
+            const r = canvas.getBoundingClientRect();
+            hand = {
+              x: (e.clientX - r.left) * ratio,
+              y: (e.clientY - r.top) * ratio,
+            };
+            if (!frame) frame = requestAnimationFrame(move);
+          });
+        })();
+
+        /* ---------- container ---------- */
+        const capacity = () => {
+          const b = BOX[order.size];
+          return Math.floor(
+            Math.min(b.volume * GOODS[order.product].density * 0.95, b.limit),
+          );
+        };
+        const box = $('box'),
+          pen = box.getContext('2d');
+        const ROWS = 5,
+          HIGH = 6;
+        let shown = 0,
+          goal = 0,
+          boxFrame = 0;
+
+        function drawBox() {
+          const W = box.width,
+            H = box.height,
+            L = BOX[order.size].length,
+            D = 2.35,
+            T = 2.39;
+          if (!W) return;
+          // length runs right and slightly down, depth runs left and down, height runs up
+          const ax = [0.93, 0.2],
+            ay = [-0.5, 0.42];
+          const wide = L * ax[0] - D * ay[0],
+            tall = L * ax[1] + D * ay[1] + T;
+          const s = Math.min((W * 0.96) / wide, (H * 0.92) / tall);
+          const ox = (W - wide * s) / 2 - D * ay[0] * s,
+            oy = (H - tall * s) / 2 + T * s;
+          const P = (x, y, z) => [
+            ox + (x * ax[0] + y * ay[0]) * s,
+            oy + (x * ax[1] + y * ay[1] - z) * s,
+          ];
+          const face = (fill, pts, edge) => {
+            pen.beginPath();
+            pts.forEach((p, i) => (i ? pen.lineTo(...p) : pen.moveTo(...p)));
+            pen.closePath();
+            pen.fillStyle = fill;
+            pen.fill();
+            if (edge) {
+              pen.strokeStyle = edge;
+              pen.stroke();
+            }
+          };
+          pen.clearRect(0, 0, W, H);
+          pen.lineJoin = 'round';
+          pen.lineWidth = Math.max(1, s * 0.012);
+          face('#c9d5d5', [
+            P(-0.1, 0.1, -0.12),
+            P(L + 0.2, 0.1, -0.12),
+            P(L + 0.2, D + 0.25, -0.12),
+            P(-0.1, D + 0.25, -0.12),
+          ]);
+          face('#a87b48', [P(0, 0, 0), P(L, 0, 0), P(L, D, 0), P(0, D, 0)]);
+          const ribs = Math.round(L / 0.28);
+          for (let i = 0; i < ribs; i++) {
+            const a = (i / ribs) * L,
+              b = ((i + 1) / ribs) * L;
+            face(i % 2 ? '#0a6f8a' : '#005d76', [
+              P(a, 0, 0),
+              P(b + 0.01, 0, 0),
+              P(b + 0.01, 0, T),
+              P(a, 0, T),
+            ]);
+          }
+          for (let i = 0; i < 8; i++)
+            face(i % 2 ? '#00566d' : '#00485c', [
+              P(0, (i / 8) * D, 0),
+              P(0, ((i + 1) / 8) * D, 0),
+              P(0, ((i + 1) / 8) * D, T),
+              P(0, (i / 8) * D, T),
+            ]);
+
+          const cols = BOX[order.size].columns,
+            dx = L / cols,
+            dy = D / ROWS,
+            dz = (T * 0.93) / HIGH,
+            slice = ROWS * HIGH;
+          const count = Math.round(shown * cols * slice);
+          for (let c = 0; c < cols; c++)
+            for (let r = 0; r < ROWS; r++)
+              for (let z = 0; z < HIGH; z++) {
+                if (c * slice + z * ROWS + r >= count) continue;
+                const g = 0.055,
+                  x0 = c * dx + g,
+                  x1 = (c + 1) * dx - g,
+                  y0 = r * dy + g,
+                  y1 = (r + 1) * dy - g,
+                  z0 = z * dz + 0.045,
+                  z1 = (z + 1) * dz - 0.045;
+                const v = ((c * 7 + r * 13 + z * 5) % 5) * 3 - 6;
+                const soft = (red, green, blue, pts) => {
+                  const f = `rgb(${red + v},${green + v},${blue + v})`;
+                  pen.lineWidth = s * 0.075;
+                  face(f, pts, f);
+                };
+                pen.lineWidth = s * 0.115;
+                face(
+                  '#7d6035',
+                  [
+                    P(x0, y1, z0),
+                    P(x1, y1, z0),
+                    P(x1, y0, z0),
+                    P(x1, y0, z1),
+                    P(x0, y0, z1),
+                    P(x0, y1, z1),
+                  ],
+                  '#7d6035',
+                );
+                soft(236, 215, 168, [
+                  P(x0, y0, z1),
+                  P(x1, y0, z1),
+                  P(x1, y1, z1),
+                  P(x0, y1, z1),
+                ]);
+                soft(190, 158, 104, [
+                  P(x1, y0, z0),
+                  P(x1, y1, z0),
+                  P(x1, y1, z1),
+                  P(x1, y0, z1),
+                ]);
+                soft(215, 187, 134, [
+                  P(x0, y1, z0),
+                  P(x1, y1, z0),
+                  P(x1, y1, z1),
+                  P(x0, y1, z1),
+                ]);
+                pen.lineWidth = Math.max(1, s * 0.016);
+                pen.strokeStyle = '#00607a';
+                pen.setLineDash([s * 0.05, s * 0.04]);
+                pen.beginPath();
+                pen.moveTo(...P(x0 + 0.05, y1, z0));
+                pen.lineTo(...P(x0 + 0.05, y1, z1));
+                pen.stroke();
+                pen.setLineDash([]);
+              }
+          pen.strokeStyle = '#003443';
+          pen.lineWidth = Math.max(2, s * 0.05);
+          const run = (...p) => {
+            pen.beginPath();
+            p.forEach((q, i) => (i ? pen.lineTo(...q) : pen.moveTo(...q)));
+            pen.stroke();
+          };
+          run(P(0, D, 0), P(L, D, 0), P(L, 0, 0));
+          run(P(0, 0, T), P(L, 0, T), P(L, D, T), P(0, D, T), P(0, 0, T));
+          run(P(0, D, 0), P(0, D, T));
+          run(P(L, D, 0), P(L, D, T));
+          run(P(L, 0, 0), P(L, 0, T));
+        }
+        function fillTo(level) {
+          goal = level;
+          if (still) {
+            shown = goal;
+            drawBox();
+            return;
+          }
+          if (boxFrame) return;
+          (function go() {
+            shown += (goal - shown) * 0.14;
+            const done = Math.abs(goal - shown) < 0.002;
+            if (done) shown = goal;
+            drawBox();
+            boxFrame = done ? 0 : requestAnimationFrame(go);
+          })();
+        }
+        new ResizeObserver(() => {
+          const r = Math.min(devicePixelRatio || 1, 2);
+          box.width = box.clientWidth * r;
+          box.height = box.clientHeight * r;
+          drawBox();
+        }).observe(box);
+
+        /* ---------- page state ---------- */
+        const names = Object.keys(GOODS);
+        $('names').innerHTML = names
+          .map(
+            (k) =>
+              `<button type="button" role="tab" id="t-${k}" data-p="${k}" aria-controls="item">${GOODS[k].name}</button>`,
+          )
+          .join('');
+        ['c-product', 'f-product'].forEach(
+          (id) =>
+            ($(id).innerHTML = names
+              .map((k) => `<option value="${k}">${GOODS[k].name}</option>`)
+              .join('')),
+        );
+        $('f-port').innerHTML =
+          PORTS.map(([p]) => `<option>${p}</option>`).join('') +
+          '<option>Another port</option>';
+        $('port-list').innerHTML = PORTS.map(
+          ([p, d]) =>
+            `<li><button type="button" data-port="${p}"><b>${p.split(',')[0]}</b><span class="sea"><i style="--d:${d / 40}"></i><span>${d} days</span></span></button></li>`,
+        ).join('');
+
+        const boxes = () => Math.ceil(order.tonnes / capacity());
+        const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+        const message = () =>
+          [
+            'Hello Sorvani Exports,',
+            'Please send me your price for:',
+            '',
+            `${GOODS[order.product].name}, ${plural(order.tonnes, 'tonne')}`,
+            `${boxes()} x ${order.size} ft container, ${order.bag} kg bags`,
+            `Port: ${order.port}`,
+            `Terms: ${order.terms}`,
+            '',
+            `Name: ${order.name.trim() || '…'}`,
+            ...(order.firm.trim() ? [`Company: ${order.firm.trim()}`] : []),
+          ].join('\n');
+
+        let drawn = '';
+        function render() {
+          const g = GOODS[order.product],
+            cap = capacity(),
+            n = boxes();
+          const last = order.tonnes - (n - 1) * cap,
+            spare = n * cap - order.tonnes;
+          if (drawn !== order.product) {
+            drawn = order.product;
+            names.forEach((k) => {
+              const t = $('t-' + k),
+                on = k === drawn;
+              t.setAttribute('aria-selected', on);
+              t.tabIndex = on ? 0 : -1;
+            });
+            $('item').setAttribute('aria-labelledby', 't-' + drawn);
+            $('i-name').textContent = g.name;
+            $('i-text').textContent = g.text;
+            $('i-spec').innerHTML = Object.entries(g.spec)
+              .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`)
+              .join('');
+            $('i-fill').textContent =
+              `Fill a container with ${g.name.toLowerCase()}`;
+            pourItem(drawn);
+          }
+          document.querySelectorAll('[data-k]').forEach((el) => {
+            if (el.value !== String(order[el.dataset.k]))
+              el.value = order[el.dataset.k];
+          });
+          ['size', 'bag', 'terms'].forEach((k) =>
+            document
+              .querySelectorAll(`[name=${k}]`)
+              .forEach((r) => (r.checked = r.value === String(order[k]))),
+          );
+          $('tonnes').value = order.tonnes;
+          $('t-out').textContent = plural(order.tonnes, 'tonne');
+          const heavy = BOX[order.size].volume * g.density * 0.95 > cap * 1.15;
+          const share = `${Math.round((last / cap) * 100)}%`;
+          $('r-head').textContent =
+            n === 1
+              ? spare
+                ? heavy
+                  ? `${share} of the weight limit`
+                  : `${share} full`
+                : heavy
+                  ? 'At the weight limit'
+                  : 'One full container'
+              : spare
+                ? `${n - 1} full, 1 at ${share}`
+                : `${n} full containers`;
+          $('r-text').textContent =
+            `${((order.tonnes * 1000) / order.bag).toLocaleString('en-IN')} bags. ` +
+            (heavy
+              ? `This product is heavy, so a 40 ft container reaches its weight limit before it looks full. `
+              : '') +
+            (spare
+              ? `You can add ${plural(spare, 'more tonne')} at almost the same freight.`
+              : 'You pay the lowest freight per kilo.');
+          const more = spare || cap,
+            room = order.tonnes + more <= 60;
+          $('r-fill').hidden = !room;
+          $('r-fill').style.display = room ? '' : 'none';
+          $('r-fill').textContent = spare
+            ? `Fill it: add ${plural(more, 'tonne')}`
+            : 'Add another container';
+          $('r-fill').dataset.to = order.tonnes + more;
+          box.setAttribute(
+            'aria-label',
+            `${order.size} foot container, ${Math.round((last / cap) * 100)}% full`,
+          );
+          const b = BOX[order.size];
+          // Heavy goods reach the weight limit before the space runs out.
+          fillTo(Math.min(1, last / (b.volume * g.density * 0.95)));
+          document
+            .querySelectorAll('[data-port]')
+            .forEach((p) =>
+              p.setAttribute('aria-pressed', p.dataset.port === order.port),
+            );
+          $('msg').textContent = message();
+          $('bar-text').textContent =
+            `${g.name}, ${plural(order.tonnes, 'tonne')} to ${order.port.split(',')[0]}`;
+        }
+        const set = (k, v) => {
+          order[k] = v;
+          render();
+        };
+
+        $('names').addEventListener('click', (e) => {
+          const b = e.target.closest('[data-p]');
+          if (b) set('product', b.dataset.p);
+        });
+        $('names').addEventListener('keydown', (e) => {
+          const step = {
+            ArrowDown: 1,
+            ArrowRight: 1,
+            ArrowUp: -1,
+            ArrowLeft: -1,
+          }[e.key];
+          if (!step) return;
+          e.preventDefault();
+          set(
+            'product',
+            names[
+              (names.indexOf(order.product) + step + names.length) %
+                names.length
+            ],
+          );
+          $('t-' + order.product).focus();
+        });
+        document.querySelectorAll('[data-k]').forEach((el) =>
+          el.addEventListener('input', () => {
+            set(el.dataset.k, el.value);
+            if (el.dataset.k === 'name' && el.value.trim()) fail('');
+          }),
+        );
+        document
+          .querySelectorAll('[type=radio]')
+          .forEach((r) =>
+            r.addEventListener('change', () =>
+              set(r.name, r.name === 'terms' ? r.value : +r.value),
+            ),
+          );
+        $('tonnes').addEventListener('input', (e) =>
+          set('tonnes', +e.target.value),
+        );
+        $('r-fill').addEventListener('click', (e) =>
+          set('tonnes', +e.currentTarget.dataset.to),
+        );
+        $('port-list').addEventListener('click', (e) => {
+          const b = e.target.closest('[data-port]');
+          if (b) set('port', b.dataset.port);
+        });
+
+        function fail(text) {
+          $('e-name').textContent = text;
+          $('f-name').setAttribute('aria-invalid', !!text);
+        }
+        const ready = () => {
+          if (order.name.trim()) return true;
+          fail('Please enter your name so we know who to reply to.');
+          $('f-name').focus();
+          return false;
+        };
+        $('form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (ready())
+            window.open(
+              `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message())}`,
+              '_blank',
+              'noopener',
+            );
+        });
+        $('copy').addEventListener('click', async (e) => {
+          if (!ready()) return;
+          const b = e.currentTarget;
+          try {
+            await navigator.clipboard.writeText(message());
+            b.textContent = 'Copied';
+          } catch {
+            getSelection().selectAllChildren($('msg'));
+            b.textContent = 'Selected, now copy it';
+          }
+          setTimeout(() => (b.textContent = 'Copy for email'), 2500);
+        });
+        render();
+      })();
+    </script>
+  </body>
+</html>

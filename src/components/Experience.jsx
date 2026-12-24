@@ -24,7 +24,7 @@ const experience = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="w-full flex flex-col scroll-mt-24">
+    <section id="experience" className="w-full flex flex-col scroll-mt-28">
       <div className="inline-flex items-center gap-2 bg-pure-white border-[3px] border-b-0 border-stroke-obsidian px-4 py-2 rounded-t-xl self-start z-10 -mb-[3px] shadow-[4px_0px_0px_#0B0F19]">
         <h2 className="font-headline-sm text-lg sm:text-headline-sm uppercase font-extrabold">
           Experience &amp; Education
