@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://0xkaushal.dev/sitemap.xml
+Sitemap: https://www.0xkaushal.dev/sitemap.xml
