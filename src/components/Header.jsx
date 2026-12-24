@@ -59,7 +59,7 @@ export default function Header() {
 
         <nav className="hidden lg:flex items-center gap-1 bg-canvas-cream border-[2px] border-stroke-obsidian rounded-full px-2 py-1 shadow-[2px_2px_0px_#0B0F19]">
           <a
-            className="font-label-badge text-xs px-3 py-1 rounded-full transition-all text-stroke-obsidian border-[2px] border-transparent font-bold hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#0B0F19] active:translate-y-0.5 active:shadow-none"
+            className="font-label-badge text-xs px-2 xl:px-3 py-1 rounded-full transition-all text-stroke-obsidian border-[2px] border-transparent font-bold hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#0B0F19] active:translate-y-0.5 active:shadow-none"
             data-path="home"
             aria-current={active === 'home' ? 'location' : undefined}
             href="#"
@@ -67,7 +67,7 @@ export default function Header() {
             Home
           </a>
           <a
-            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-3 py-1 rounded-full transition-all font-bold"
+            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
             data-path="about"
             aria-current={active === 'about' ? 'location' : undefined}
             href="#about"
@@ -75,7 +75,7 @@ export default function Header() {
             About
           </a>
           <a
-            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-3 py-1 rounded-full transition-all font-bold"
+            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
             data-path="skills"
             aria-current={active === 'skills' ? 'location' : undefined}
             href="#skills"
@@ -83,7 +83,7 @@ export default function Header() {
             Skills
           </a>
           <a
-            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-3 py-1 rounded-full transition-all font-bold"
+            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
             data-path="projects"
             aria-current={active === 'projects' ? 'location' : undefined}
             href="#projects"
@@ -91,7 +91,13 @@ export default function Header() {
             Projects
           </a>
           <a
-            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-3 py-1 rounded-full transition-all font-bold"
+            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
+            href="/services/"
+          >
+            Services
+          </a>
+          <a
+            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
             data-path="interactive-lab"
             aria-current={active === 'interactive-lab' ? 'location' : undefined}
             href="#interactive-lab"
@@ -99,7 +105,7 @@ export default function Header() {
             Lab
           </a>
           <a
-            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-3 py-1 rounded-full transition-all font-bold"
+            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
             data-path="contact"
             aria-current={active === 'contact' ? 'location' : undefined}
             href="#contact"
@@ -193,6 +199,12 @@ export default function Header() {
           </a>
           <a
             className="px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"
+            href="/services/"
+          >
+            SERVICES
+          </a>
+          <a
+            className="px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"
             href="#interactive-lab"
             onClick={() => setMenuOpen((open) => !open)}
           >
@@ -206,7 +218,7 @@ export default function Header() {
             CONTACT
           </a>
           <a
-            className="px-3 py-2 bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19] flex items-center justify-center gap-1"
+            className="col-span-full px-3 py-2 bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19] flex items-center justify-center gap-1"
             href="/kaushal-gohil-resume.pdf"
             download
             onClick={() => setMenuOpen((open) => !open)}

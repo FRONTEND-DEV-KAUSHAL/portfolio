@@ -1,0 +1,1233 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      Business websites and custom software in Surat | Kaushal Gohil
+    </title>
+    <meta
+      name="description"
+      content="One-page websites with WhatsApp inquiry from ₹9,999, product catalogues, and custom software for stock, billing and orders. Built in Surat by Kaushal Gohil."
+    />
+    <link rel="canonical" href="https://0xkaushal.dev/services/" />
+    <meta name="theme-color" content="#a81c25" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://0xkaushal.dev/services/" />
+    <meta
+      property="og:title"
+      content="Websites and software for your business"
+    />
+    <meta
+      property="og:description"
+      content="Get inquiries straight on your WhatsApp. See plans, prices and a working example."
+    />
+    <meta
+      property="og:image"
+      content="https://0xkaushal.dev/images/services/textile-desktop.jpg"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap"
+    />
+    <style>
+      :root {
+        --red: #a81c25;
+        --dark: #7c1019;
+        --ink: #1a1f33;
+        --soft: #535a70;
+        --rule: #c9d5e8;
+        --margin: #e2868c;
+        --paper: #fff;
+        --wash: #eef3fa;
+        --yellow: #ffd43d;
+        --wa: #0b7a4b;
+        --pad: max(clamp(1.15rem, 5vw, 5rem), calc((100vw - 84rem) / 2));
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 1.5rem;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        font:
+          400 1.125rem/1.55 'Anek Latin',
+          system-ui,
+          sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      h1,
+      h2,
+      h3 {
+        font-stretch: 82%;
+        font-weight: 750;
+        line-height: 1;
+        letter-spacing: -0.012em;
+        text-wrap: balance;
+      }
+      h2 {
+        font-size: clamp(2.5rem, 5.6vw, 4.6rem);
+      }
+      h3 {
+        font-size: 1.75rem;
+      }
+      a {
+        color: inherit;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+      :focus-visible {
+        outline: 3px solid var(--ink);
+        outline-offset: 3px;
+      }
+      .red :focus-visible {
+        outline-color: var(--yellow);
+      }
+      section {
+        padding: clamp(4rem, 9vw, 7.5rem) var(--pad);
+      }
+      .lead {
+        color: var(--soft);
+        font-size: 1.25rem;
+        line-height: 1.45;
+        max-width: 36rem;
+        margin-top: 1rem;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3.3rem;
+        padding: 0.55rem 1.5rem 0.4rem;
+        border-radius: 6px;
+        background: var(--wa);
+        color: #fff;
+        font-weight: 650;
+        font-size: 1.15rem;
+        text-align: center;
+        text-decoration: none;
+        transition:
+          background 0.2s,
+          color 0.2s;
+      }
+      .btn:hover {
+        background: #075c38;
+      }
+      .btn.plain {
+        background: none;
+        color: var(--ink);
+        box-shadow: inset 0 0 0 2px var(--ink);
+      }
+      .btn.plain:hover {
+        background: var(--ink);
+        color: #fff;
+      }
+      .red .btn {
+        background: var(--yellow);
+        color: var(--ink);
+      }
+      .red .btn:hover {
+        background: #ffe27d;
+      }
+      .red .btn.plain {
+        background: none;
+        color: #fff;
+        box-shadow: inset 0 0 0 2px #ffffffb3;
+      }
+      .red .btn.plain:hover {
+        background: #ffffff24;
+      }
+
+      /* red cloth cover, stitched like an account book */
+      .red {
+        background: var(--red);
+        color: #fff;
+      }
+      .cover {
+        position: relative;
+        padding: 0;
+        overflow: hidden;
+        background:
+          repeating-linear-gradient(0deg, #0000 0 2px, #00000010 2px 3px),
+          repeating-linear-gradient(90deg, #0000 0 2px, #ffffff0b 2px 3px),
+          var(--red);
+      }
+      .cover::before {
+        content: '';
+        position: absolute;
+        inset: clamp(0.6rem, 1.4vw, 1.2rem);
+        border: 2px dashed #ffffff8c;
+        border-radius: 8px;
+        pointer-events: none;
+      }
+      .top {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: clamp(1.5rem, 2.8vw, 2.4rem) var(--pad) 0;
+      }
+      .top b {
+        font-size: 1.3rem;
+        font-weight: 700;
+      }
+      .top b a {
+        text-decoration: none;
+      }
+      .top nav {
+        display: flex;
+        gap: 2rem;
+      }
+      .top nav a {
+        text-decoration: none;
+        padding: 0.4rem 0;
+        font-weight: 500;
+      }
+      .top nav a:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.35em;
+      }
+      .open {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1.35fr 1fr;
+        gap: clamp(2rem, 5vw, 5rem);
+        align-items: end;
+        padding: clamp(2.6rem, 6vw, 5rem) var(--pad) 0;
+      }
+      .open > div:first-child {
+        align-self: center;
+        padding-bottom: clamp(3rem, 7vw, 6rem);
+      }
+      h1 {
+        font-size: clamp(3.4rem, 8.3vw, 8rem);
+        line-height: 0.88;
+        font-weight: 800;
+        font-stretch: 78%;
+      }
+      .open p.say {
+        font-size: clamp(1.2rem, 1.7vw, 1.45rem);
+        line-height: 1.4;
+        max-width: 33rem;
+        margin: 1.6rem 0 2rem;
+      }
+      .acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+      }
+      .phone {
+        width: min(100%, 25rem);
+        justify-self: center;
+        background: #10141f;
+        border-radius: 2.4rem 2.4rem 0 0;
+        padding: 0.75rem 0.75rem 0;
+        box-shadow:
+          0 0 0 1px #ffffff30,
+          0 30px 60px #3d050a80;
+      }
+      .screen {
+        background: #ece5dc;
+        color: #111b21;
+        border-radius: 1.8rem 1.8rem 0 0;
+        overflow: hidden;
+        font-size: 1rem;
+        line-height: 1.42;
+        min-height: 29rem;
+      }
+      .screen header {
+        background: #0b6b52;
+        color: #fff;
+        padding: 1.1rem 1.2rem 0.8rem;
+        font-weight: 650;
+        font-size: 1.1rem;
+      }
+      .screen header span {
+        display: block;
+        font-weight: 400;
+        font-size: 0.92rem;
+      }
+      .b {
+        width: fit-content;
+        max-width: 87%;
+        margin: 0.8rem 0.8rem 0;
+        padding: 0.65rem 0.8rem 0.5rem;
+        border-radius: 0 10px 10px;
+        background: #fff;
+        animation: in 0.5s both cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      .b.me {
+        margin-left: auto;
+        background: #d9fdd3;
+        border-radius: 10px 0 10px 10px;
+      }
+      .b time {
+        display: block;
+        text-align: right;
+        font-size: 0.8rem;
+        color: #5b6a72;
+      }
+      .b:nth-of-type(1) {
+        animation: none;
+      }
+      .b:nth-of-type(2) {
+        animation-delay: 0.9s;
+      }
+      .b:nth-of-type(3) {
+        animation-delay: 1.8s;
+      }
+      @keyframes in {
+        from {
+          transform: translateY(18px);
+        }
+      }
+
+      /* example */
+      .ex {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+        gap: clamp(2rem, 5vw, 5rem);
+        align-items: center;
+      }
+      .ex .acts {
+        margin-top: 1.8rem;
+      }
+      .shots {
+        position: relative;
+        padding: 0 0 2rem 0;
+      }
+      .shots a {
+        display: block;
+      }
+      .shots .d {
+        width: 94%;
+        margin-left: auto;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow:
+          0 0 0 1px #1a1f3326,
+          0 24px 50px #1a1f3333;
+      }
+      .shots .m {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 21%;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow:
+          0 0 0 5px #10141f,
+          0 18px 40px #1a1f3366;
+      }
+
+      /* plans: one open ledger */
+      .plans {
+        background: var(--wash);
+      }
+      .book {
+        margin-top: 3rem;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        background: var(--paper);
+        border-radius: 8px;
+        box-shadow:
+          0 0 0 1px var(--rule),
+          0 22px 44px #1a1f331a;
+      }
+      .plan {
+        display: grid;
+        grid-row: span 5;
+        grid-template-rows: subgrid;
+        padding: 2rem 1.8rem 1.8rem 2.7rem;
+        position: relative;
+      }
+      .plan::before {
+        content: '';
+        position: absolute;
+        inset: 0 auto 0 1.4rem;
+        width: 5px;
+        border-inline: 1.5px solid var(--margin);
+      }
+      .plan + .plan {
+        border-left: 1px solid var(--rule);
+      }
+      .plan.best {
+        background: #fff8d9;
+      }
+      .for {
+        color: var(--soft);
+        margin: 0.5rem 0 1.2rem;
+        line-height: 1.4;
+      }
+      .price {
+        font-size: 3.3rem;
+        font-weight: 750;
+        font-stretch: 80%;
+        line-height: 1;
+        font-variant-numeric: tabular-nums;
+      }
+      .price small {
+        display: block;
+        font-size: 1.05rem;
+        font-weight: 500;
+        font-stretch: 100%;
+        color: var(--soft);
+        margin-top: 0.35rem;
+      }
+      .plan ul {
+        list-style: none;
+        padding: 0;
+        margin: 1.4rem 0 1.6rem;
+        border-top: 1px solid var(--rule);
+      }
+      .plan li {
+        padding: 0.62rem 0 0.45rem;
+        border-bottom: 1px solid var(--rule);
+        line-height: 1.35;
+      }
+      .best ul,
+      .best li {
+        border-color: #dccf97;
+      }
+      .pick {
+        position: absolute;
+        top: -1rem;
+        left: 2.7rem;
+        background: var(--ink);
+        color: #fff;
+        border-radius: 4px;
+        padding: 0.3rem 0.8rem 0.15rem;
+        font-weight: 600;
+        font-size: 1rem;
+      }
+      .also {
+        margin-top: 1.6rem;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem 2.5rem;
+        color: var(--soft);
+      }
+      .also b {
+        color: var(--ink);
+        display: block;
+      }
+
+      /* custom software estimate */
+      .calc {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        gap: clamp(2rem, 5vw, 4.5rem);
+        margin-top: 2.8rem;
+        align-items: start;
+      }
+      fieldset {
+        border: 0;
+        padding: 0;
+        min-width: 0;
+      }
+      legend {
+        font-weight: 650;
+        font-size: 1.25rem;
+        margin-bottom: 0.8rem;
+        padding: 0;
+      }
+      .opt {
+        display: grid;
+        grid-template-columns: 1.7rem 1fr auto;
+        gap: 0.1rem 1rem;
+        align-items: start;
+        padding: 1rem 0.8rem 0.8rem;
+        border-top: 1px solid var(--rule);
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+      .opt:last-child {
+        border-bottom: 1px solid var(--rule);
+      }
+      .opt:hover {
+        background: var(--wash);
+      }
+      .opt:has(:checked) {
+        background: #fff8d9;
+      }
+      .opt input {
+        width: 1.45rem;
+        height: 1.45rem;
+        accent-color: var(--red);
+        margin: 0.1rem 0 0;
+      }
+      .opt b {
+        font-weight: 650;
+        font-size: 1.2rem;
+        line-height: 1.3;
+      }
+      .opt em {
+        font-style: normal;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .opt span {
+        grid-column: 2/4;
+        color: var(--soft);
+        line-height: 1.4;
+      }
+      .slip {
+        position: sticky;
+        top: 1.5rem;
+        background: #fff;
+        padding: 1.8rem 1.6rem 2.2rem;
+        filter: drop-shadow(0 0 1px #1a1f3380)
+          drop-shadow(0 14px 22px #1a1f3326);
+        -webkit-mask: conic-gradient(
+            from -45deg at bottom,
+            #0000,
+            #000 1deg 89deg,
+            #0000 90deg
+          )
+          50%/16px 100%;
+        mask: conic-gradient(
+            from -45deg at bottom,
+            #0000,
+            #000 1deg 89deg,
+            #0000 90deg
+          )
+          50%/16px 100%;
+      }
+      .wrap {
+        position: sticky;
+        top: 1.5rem;
+        filter: drop-shadow(0 0 1px #1a1f3399)
+          drop-shadow(0 12px 20px #1a1f3329);
+      }
+      .wrap .slip {
+        position: static;
+        filter: none;
+      }
+      .slip h3 {
+        padding-bottom: 0.9rem;
+        border-bottom: 2px solid var(--red);
+      }
+      .slip dl {
+        font-variant-numeric: tabular-nums;
+      }
+      .slip dl div {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.6rem 0 0.4rem;
+        border-bottom: 1px solid var(--rule);
+        line-height: 1.35;
+      }
+      .slip dd {
+        margin: 0;
+        white-space: nowrap;
+      }
+      .sum {
+        font-size: 2.35rem;
+        font-weight: 750;
+        font-stretch: 80%;
+        line-height: 1.05;
+        margin: 1.1rem 0 0.4rem;
+        font-variant-numeric: tabular-nums;
+      }
+      .slip p:not(.sum) {
+        color: var(--soft);
+        line-height: 1.4;
+        margin-bottom: 1.2rem;
+      }
+      .slip .btn {
+        width: 100%;
+      }
+
+      /* steps, about, questions */
+      .how {
+        background: var(--wash);
+      }
+      .how ol {
+        list-style: none;
+        padding: 0;
+        margin-top: 2.8rem;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+        counter-reset: n;
+      }
+      .how li {
+        counter-increment: n;
+        border-top: 3px solid var(--red);
+        padding-top: 1rem;
+      }
+      .how li::before {
+        content: counter(n);
+        display: block;
+        font-size: 3rem;
+        font-weight: 750;
+        font-stretch: 80%;
+        line-height: 1;
+        color: var(--red);
+        margin-bottom: 0.6rem;
+      }
+      .how li p {
+        color: var(--soft);
+        margin-top: 0.5rem;
+      }
+      .me-row {
+        display: grid;
+        grid-template-columns: minmax(14rem, 22rem) 1fr;
+        gap: clamp(2rem, 6vw, 6rem);
+        align-items: center;
+      }
+      .me-row img {
+        border-radius: 8px;
+        width: 100%;
+      }
+      .me-row p {
+        max-width: 38rem;
+        margin-top: 1.1rem;
+        font-size: 1.2rem;
+      }
+      .faq {
+        display: grid;
+        grid-template-columns: 1fr 1.6fr;
+        gap: 2rem 5rem;
+        border-top: 1px solid var(--rule);
+      }
+      details {
+        border-bottom: 1px solid var(--rule);
+      }
+      summary {
+        cursor: pointer;
+        list-style: none;
+        position: relative;
+        padding: 1.15rem 2.5rem 0.95rem 0;
+        font-weight: 650;
+        font-size: 1.25rem;
+        line-height: 1.3;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::after {
+        content: '+';
+        position: absolute;
+        right: 0.4rem;
+        top: 0.7rem;
+        font-size: 1.8rem;
+        font-weight: 400;
+        color: var(--red);
+      }
+      details[open] summary::after {
+        content: '\2212';
+      }
+      details p {
+        color: var(--soft);
+        padding: 0 2.5rem 1.2rem 0;
+        max-width: 42rem;
+      }
+      .end {
+        position: relative;
+        text-align: left;
+      }
+      .end h2 {
+        max-width: 12em;
+        font-size: clamp(2.8rem, 7vw, 6rem);
+        line-height: 0.92;
+      }
+      .end p {
+        font-size: 1.25rem;
+        margin: 1.2rem 0 2rem;
+        max-width: 34rem;
+      }
+      footer {
+        padding: 1.8rem var(--pad);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 2rem;
+        justify-content: space-between;
+        color: var(--soft);
+      }
+      .bar {
+        display: none;
+      }
+
+      @media (max-width: 1020px) {
+        .book {
+          grid-template-columns: 1fr;
+        }
+        .plan {
+          display: block;
+          padding-block: 2.4rem;
+        }
+        .plan + .plan {
+          border-left: 0;
+          border-top: 1px solid var(--rule);
+        }
+        .plan .btn {
+          width: 100%;
+        }
+        .ex,
+        .calc,
+        .faq {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .how ol {
+          grid-template-columns: 1fr 1fr;
+        }
+        .wrap {
+          position: static;
+        }
+        .also {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 820px) {
+        .top nav {
+          display: none;
+        }
+        .open {
+          grid-template-columns: 1fr;
+        }
+        .open > div:first-child {
+          padding-bottom: 0;
+        }
+        .screen {
+          min-height: 0;
+          padding-bottom: 1.4rem;
+        }
+      }
+      @media (max-width: 640px) {
+        .cover::before {
+          inset: 0.5rem;
+        }
+        .acts .btn {
+          width: 100%;
+        }
+        .how ol {
+          grid-template-columns: 1fr;
+          gap: 1.6rem;
+        }
+        .me-row {
+          grid-template-columns: 1fr;
+        }
+        .me-row img {
+          max-width: 15rem;
+        }
+        .opt {
+          padding-inline: 0.4rem;
+          gap: 0.1rem 0.7rem;
+        }
+        .opt b {
+          font-size: 1.12rem;
+        }
+        .shots {
+          padding-bottom: 1rem;
+        }
+        .shots .d {
+          width: 100%;
+        }
+        .shots .m {
+          width: 25%;
+          left: 0.6rem;
+          bottom: -1.2rem;
+        }
+        body {
+          padding-bottom: calc(3.9rem + env(safe-area-inset-bottom));
+        }
+        .bar {
+          display: grid;
+          grid-template-columns: 1fr 1.7fr;
+          position: fixed;
+          inset: auto 0 0;
+          z-index: 9;
+          background: var(--ink);
+          padding-bottom: env(safe-area-inset-bottom);
+        }
+        .bar a {
+          display: grid;
+          place-items: center;
+          min-height: 3.9rem;
+          font-weight: 650;
+          color: #fff;
+          text-decoration: none;
+        }
+        .bar a + a {
+          background: var(--wa);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="cover red">
+      <div class="top">
+        <b><a href="/">Kaushal Gohil</a></b>
+        <nav aria-label="Main">
+          <a href="#example">Example</a><a href="#plans">Plans and prices</a
+          ><a href="#software">Custom software</a
+          ><a href="#questions">Questions</a>
+        </nav>
+      </div>
+      <div class="open">
+        <div>
+          <h1>Your next customer, on your WhatsApp</h1>
+          <p class="say">
+            I build websites and custom software for shops, traders and
+            manufacturers. People see your products, send an inquiry, and it
+            comes only to you.
+          </p>
+          <div class="acts">
+            <a
+              class="btn"
+              href="https://wa.me/918799303752?text=Hello%20Kaushal%2C%20I%20want%20a%20website%20for%20my%20business."
+              >Message me on WhatsApp</a
+            ><a class="btn plain" href="#plans">See plans and prices</a>
+          </div>
+        </div>
+        <div
+          class="phone"
+          role="img"
+          aria-label="Example of a website inquiry arriving on WhatsApp"
+        >
+          <div class="screen" aria-hidden="true">
+            <header>New inquiry<span>from your website</span></header>
+            <div class="b">
+              Hello Vanaat Fabrics,<br />Please send me your rate for:<br />1.
+              Zari brocade, 200 metres<br />2. Satin silk in Rani pink, 100
+              metres<br /><br />Name: Meera<br />City: Jaipur<time
+                >11:42 am</time
+              >
+            </div>
+            <div class="b me">
+              Hello Meera ji, both are in stock. Sending rates and photos
+              now.<time>11:44 am</time>
+            </div>
+            <div class="b">
+              Great. Please courier a swatch also.<time>11:45 am</time>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="example">
+        <div class="ex">
+          <div>
+            <h2>Try a finished one</h2>
+            <p class="lead">
+              This is a sample I made for a fabric manufacturer. Pick two
+              fabrics, press send, and see what the owner would receive.
+            </p>
+            <div class="acts">
+              <a class="btn plain" href="/demo/textile/"
+                >Open the sample website</a
+              >
+            </div>
+          </div>
+          <div class="shots">
+            <a class="d" href="/demo/textile/" tabindex="-1" aria-hidden="true"
+              ><img
+                src="/images/services/textile-desktop.webp"
+                width="1200"
+                height="750"
+                alt=""
+                loading="lazy"
+                decoding="async"
+            /></a>
+            <div class="m">
+              <img
+                src="/images/services/textile-mobile.webp"
+                width="390"
+                height="780"
+                alt="The sample website on a phone"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="plans" id="plans">
+        <h2>Website plans</h2>
+        <p class="lead">
+          One-time price. Your design is made for your business, and every plan
+          works properly on phones.
+        </p>
+        <div class="book">
+          <article class="plan">
+            <h3>One page</h3>
+            <p class="for">
+              For a shop or service that needs a proper link to share.
+            </p>
+            <p class="price">₹9,999<small>Ready in about 7 days</small></p>
+            <ul>
+              <li>One long page with your story, work and contact</li>
+              <li>Up to 10 products or services with photos</li>
+              <li>Inquiry form that opens WhatsApp</li>
+              <li>Call button and Google Map</li>
+              <li>2 rounds of changes</li>
+            </ul>
+            <a
+              class="btn plain"
+              href="https://wa.me/918799303752?text=Hello%20Kaushal%2C%20I%20am%20interested%20in%20the%20One%20page%20plan%20(%E2%82%B99%2C999)."
+              >Ask about One page</a
+            >
+          </article>
+          <article class="plan best">
+            <span class="pick">Best for manufacturers and traders</span>
+            <h3>Catalogue</h3>
+            <p class="for">
+              For businesses with a range that buyers want to browse.
+            </p>
+            <p class="price">₹19,999<small>Ready in about 14 days</small></p>
+            <ul>
+              <li>Up to 5 pages and 50 products</li>
+              <li>Categories and filters</li>
+              <li>Buyers add many products to one inquiry</li>
+              <li>Google Business Profile and basic Google search setup</li>
+              <li>3 rounds of changes</li>
+            </ul>
+            <a
+              class="btn"
+              href="https://wa.me/918799303752?text=Hello%20Kaushal%2C%20I%20am%20interested%20in%20the%20Catalogue%20plan%20(%E2%82%B919%2C999)."
+              >Ask about Catalogue</a
+            >
+          </article>
+          <article class="plan">
+            <h3>Catalogue with admin</h3>
+            <p class="for">For owners who change products and prices often.</p>
+            <p class="price">₹39,999<small>Ready in about 4 weeks</small></p>
+            <ul>
+              <li>Everything in Catalogue, with no product limit</li>
+              <li>Add and edit products from your phone</li>
+              <li>Every inquiry saved in one list, with its status</li>
+              <li>Download inquiries to Excel</li>
+              <li>Training for you and your staff</li>
+            </ul>
+            <a
+              class="btn plain"
+              href="https://wa.me/918799303752?text=Hello%20Kaushal%2C%20I%20am%20interested%20in%20the%20Catalogue%20with%20admin%20plan%20(%E2%82%B939%2C999)."
+              >Ask about admin plan</a
+            >
+          </article>
+        </div>
+        <div class="also">
+          <p>
+            <b>Domain and hosting</b>Bought in your name and paid at actual
+            cost.
+          </p>
+          <p>
+            <b>Payment</b>Half to start. Half when you approve it, before it
+            goes live.
+          </p>
+          <p>
+            <b>Yearly care, ₹4,999</b>Optional. Small text and photo changes,
+            backups and fixes.
+          </p>
+        </div>
+      </section>
+
+      <section id="software">
+        <h2>Software made for how you work</h2>
+        <p class="lead">
+          Still running on registers, Excel and phone calls? Tick what you need
+          and see a starting price.
+        </p>
+        <div class="calc">
+          <fieldset id="opts">
+            <legend>What should it do?</legend>
+            <label class="opt"
+              ><input
+                type="checkbox"
+                value="35000"
+                data-n="Stock and godown"
+                checked
+              /><b>Stock and godown</b><em>₹35,000</em
+              ><span
+                >What came in, what went out, and what is running low.</span
+              ></label
+            >
+            <label class="opt"
+              ><input
+                type="checkbox"
+                value="30000"
+                data-n="Quotation and GST bills"
+                checked
+              /><b>Quotation and GST bills</b><em>₹30,000</em
+              ><span
+                >Make a quote, turn it into a bill and share the PDF.</span
+              ></label
+            >
+            <label class="opt"
+              ><input
+                type="checkbox"
+                value="30000"
+                data-n="Orders and dispatch"
+              /><b>Orders and dispatch</b><em>₹30,000</em
+              ><span>See each order from booking to delivery.</span></label
+            >
+            <label class="opt"
+              ><input
+                type="checkbox"
+                value="25000"
+                data-n="Payment follow-up"
+              /><b>Payment follow-up</b><em>₹25,000</em
+              ><span
+                >Who owes how much, since when, with reminders.</span
+              ></label
+            >
+            <label class="opt"
+              ><input
+                type="checkbox"
+                value="25000"
+                data-n="Staff attendance and salary"
+              /><b>Staff attendance and salary</b><em>₹25,000</em
+              ><span
+                >Daily attendance, advances and monthly salary sheet.</span
+              ></label
+            >
+            <label class="opt"
+              ><input
+                type="checkbox"
+                value="45000"
+                data-n="Online store with payments"
+              /><b>Online store with payments</b><em>₹45,000</em
+              ><span>Customers order and pay by UPI or card.</span></label
+            >
+            <label class="opt"
+              ><input
+                type="checkbox"
+                value="30000"
+                data-n="AI assistant for inquiries"
+              /><b>AI assistant for inquiries</b><em>₹30,000</em
+              ><span
+                >Answers common questions day and night, then passes the buyer
+                to you.</span
+              ></label
+            >
+          </fieldset>
+          <div class="wrap">
+            <div class="slip">
+              <h3>Your estimate</h3>
+              <dl id="rows"></dl>
+              <div aria-live="polite">
+                <p class="sum" id="sum"></p>
+                <p id="hint"></p>
+              </div>
+              <a class="btn" id="send" href="https://wa.me/918799303752"
+                >Send this on WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="how">
+        <h2>From first message to live</h2>
+        <ol>
+          <li>
+            <h3>We talk</h3>
+            <p>
+              Tell me what you sell and what you need. In Surat, I can come and
+              see how you work.
+            </p>
+          </li>
+          <li>
+            <h3>Fixed quote</h3>
+            <p>
+              You get the full price, the date and the list of work in writing.
+            </p>
+          </li>
+          <li>
+            <h3>You see it early</h3>
+            <p>
+              I send a private link. You ask for changes before anyone else sees
+              it.
+            </p>
+          </li>
+          <li>
+            <h3>It goes live</h3>
+            <p>
+              I connect your domain, test every inquiry button and show you how
+              it works.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <div class="me-row">
+          <img
+            src="/images/services/kaushal.webp"
+            width="560"
+            height="560"
+            alt="Kaushal Gohil"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <h2>You deal directly with me</h2>
+            <p>
+              I am Kaushal Gohil, a full stack developer from Surat. I have been
+              building web applications professionally since 2022, including
+              payment workflows, video calling and real-time chat.
+            </p>
+            <p>
+              The person you explain your business to is the same person who
+              builds it. <a href="/">See my developer portfolio</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="questions">
+        <h2>Questions owners ask</h2>
+        <div>
+          <details open>
+            <summary>I am already on IndiaMART. Why do I need this?</summary>
+            <p>
+              You can keep both. On a marketplace, buyers see you next to your
+              competitors. On your own website they see only you, and you can
+              send the link to anyone who asks for your products.
+            </p>
+          </details>
+          <details>
+            <summary>Will a website bring me customers by itself?</summary>
+            <p>
+              Not overnight. It helps most when you share it on WhatsApp,
+              visiting cards and your Google listing. I set up the basics for
+              Google search, but nobody can honestly promise a rank.
+            </p>
+          </details>
+          <details>
+            <summary>
+              I don't have good photos or text. Is that a problem?
+            </summary>
+            <p>
+              No. Send clear phone photos and a voice note about your business.
+              I will write the text and tell you which photos to retake.
+            </p>
+          </details>
+          <details>
+            <summary>What do I pay every year?</summary>
+            <p>
+              Your domain renewal, and hosting if your site needs paid hosting.
+              You get both costs in the quote. The yearly care plan is optional.
+            </p>
+          </details>
+          <details>
+            <summary>Is the website mine?</summary>
+            <p>
+              Yes. After the final payment, the domain, the content and the code
+              belong to you.
+            </p>
+          </details>
+          <details>
+            <summary>Can we start small and add more later?</summary>
+            <p>
+              Yes. Many needs can start with one page. A catalogue, admin panel
+              or software can be added when you are ready.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section
+        class="end red cover"
+        style="padding: clamp(5rem, 10vw, 8rem) var(--pad)"
+      >
+        <h2>Tell me what you sell</h2>
+        <p>
+          Send a message or a voice note in Gujarati, Hindi or English. I will
+          tell you which option fits and what it will cost.
+        </p>
+        <div class="acts">
+          <a
+            class="btn"
+            href="https://wa.me/918799303752?text=Hello%20Kaushal%2C%20my%20business%20is%20"
+            >Message me on WhatsApp</a
+          ><a class="btn plain" href="tel:+918799303752">Call 87993 03752</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Kaushal Gohil, Surat, Gujarat</p>
+      <p>
+        <a href="mailto:gohilkaushal16@gmail.com">gohilkaushal16@gmail.com</a>
+      </p>
+    </footer>
+    <div class="bar">
+      <a href="tel:+918799303752">Call</a
+      ><a
+        href="https://wa.me/918799303752?text=Hello%20Kaushal%2C%20I%20want%20a%20website%20for%20my%20business."
+        >WhatsApp me</a
+      >
+    </div>
+
+    <script>
+      (() => {
+        // Change the common setup price here. Each option's price is its checkbox value above.
+        const SETUP = 20000,
+          NUMBER = '918799303752';
+        const $ = (s) => document.querySelector(s),
+          money = (n) => '₹' + n.toLocaleString('en-IN');
+        function update() {
+          const on = [...document.querySelectorAll('#opts :checked')],
+            rows = on.map((o) => [o.dataset.n, +o.value]);
+          if (on.length) rows.push(['Setup, logins and training', SETUP]);
+          $('#rows').replaceChildren(
+            ...rows.map(([n, v]) => {
+              const d = document.createElement('div'),
+                a = document.createElement('dt'),
+                b = document.createElement('dd');
+              a.textContent = n;
+              b.textContent = money(v);
+              d.append(a, b);
+              return d;
+            }),
+          );
+          const low = rows.reduce((t, r) => t + r[1], 0),
+            high = Math.round((low * 1.3) / 5000) * 5000;
+          $('#sum').textContent = on.length
+            ? `${money(low)} to ${money(high)}`
+            : 'Nothing ticked yet';
+          $('#hint').textContent = on.length
+            ? 'A starting range. You get a fixed price after we talk through your work.'
+            : 'Tick an option, or message me about something different.';
+          const text = on.length
+            ? `Hello Kaushal, I need software for my business:\n${on.map((o) => '- ' + o.dataset.n).join('\n')}\nEstimate shown: ${money(low)} to ${money(high)}`
+            : 'Hello Kaushal, I need custom software for my business.';
+          $('#send').href =
+            `https://wa.me/${NUMBER}?text=${encodeURIComponent(text)}`;
+        }
+        $('#opts').addEventListener('change', update);
+        update();
+      })();
+    </script>
+  </body>
+</html>
