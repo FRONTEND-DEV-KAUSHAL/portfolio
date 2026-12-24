@@ -44,7 +44,14 @@
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;700&display=swap"
+      media="print"
+      onload="this.media = 'all'"
     />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;700&display=swap"
+    /></noscript>
     <style>
       :root {
         --paint: #00485c;
@@ -569,6 +576,66 @@
         margin-top: 14px;
       }
 
+      /* from the developer, not the made-up company */
+      .maker {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+        gap: 2rem clamp(2rem, 6vw, 6rem);
+        padding: clamp(3.5rem, 7vw, 6.5rem) var(--side);
+        background: var(--pale);
+        border-top: 6px solid var(--paint);
+      }
+      .maker h2 {
+        margin-bottom: 1.2rem;
+      }
+      .maker p {
+        color: var(--soft);
+        max-width: 34rem;
+      }
+      .maker .btn {
+        margin-top: 1.6rem;
+      }
+      .scores {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem 2.2rem;
+        margin: 2.4rem 0 0.9rem;
+      }
+      .scores div {
+        display: flex;
+        flex-direction: column-reverse;
+      }
+      .scores dd {
+        margin: 0;
+        font: 800 4rem/0.9 var(--head);
+        font-variant-numeric: lining-nums;
+      }
+      .maker .fine {
+        font-size: 0.95rem;
+      }
+      .maker ul {
+        list-style: none;
+        padding: 0;
+      }
+      .maker li {
+        padding: 1.1rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .maker li:first-child {
+        padding-top: 0;
+      }
+      .maker li b {
+        display: block;
+        font-size: 1.15em;
+      }
+      .maker li a {
+        font-weight: 600;
+      }
+      @media (max-width: 1000px) {
+        .maker {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
       footer {
         background: var(--ink);
         color: #fff;
@@ -698,8 +765,9 @@
   <body>
     <a class="skip" href="#products">Skip to products</a>
     <p class="sample">
-      This is a sample website. The company is made up.
-      <a href="/services/">Get one for your business</a>
+      Sample website, made-up company.
+      <a href="#quality">Test its quality</a> or
+      <a href="/services/">get one for your business</a>
     </p>
     <header class="top">
       <a class="brand" href="#top">Sorvani Exports</a>
@@ -946,6 +1014,75 @@
       </section>
     </main>
 
+    <aside class="maker" id="quality" aria-labelledby="q-title">
+      <div>
+        <h2 id="q-title">Test this website before you trust it</h2>
+        <p>
+          I am Kaushal Gohil, and I built this sample. Good work is easier to
+          check than to describe, so try these on your own phone. Then try them
+          on any other website you are comparing.
+        </p>
+        <a class="btn paint" href="/services/#compare"
+          >What you get for the price</a
+        >
+        <dl class="scores">
+          <div>
+            <dt>Phone speed</dt>
+            <dd>97</dd>
+          </div>
+          <div>
+            <dt>Accessibility</dt>
+            <dd>100</dd>
+          </div>
+          <div>
+            <dt>Best practices</dt>
+            <dd>100</dd>
+          </div>
+        </dl>
+        <p class="fine">
+          Out of 100, from Google's Lighthouse test on 25 December 2026. Speed
+          changes a little each time, so this is the middle of five runs.
+          <a
+            href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.0xkaushal.dev%2Fdemo%2Fexport%2F&amp;form_factor=mobile"
+            target="_blank"
+            rel="noopener"
+            >Run the test yourself</a
+          >. The search score will be low, because samples are kept out of
+          Google on purpose.
+        </p>
+      </div>
+      <ul>
+        <li>
+          <b>Change the tonnes</b>
+          <p>
+            <a href="#container">The container fills as you add weight</a> and
+            tells the buyer when they need another one.
+          </p>
+        </li>
+        <li>
+          <b>Send without a name</b>
+          <p>
+            <a href="#inquiry">Press send with the name empty.</a> It asks for
+            it, so you always know who is writing.
+          </p>
+        </li>
+        <li>
+          <b>Read the message before it goes</b>
+          <p>
+            Product, quantity, port and price terms are already written. You can
+            quote from the first message.
+          </p>
+        </li>
+        <li>
+          <b>Open it on a phone</b>
+          <p>
+            Nothing is cut off or too small to press. I check every page from
+            small phones to large screens.
+          </p>
+        </li>
+      </ul>
+    </aside>
+
     <footer>
       <p>Sorvani Exports is a made-up company. All details here are samples.</p>
       <p>Website by <a href="/services/">Kaushal Gohil</a></p>
@@ -1189,13 +1326,61 @@
         const seedLength = (kind) =>
           Math.round(GOODS[kind].len * ratio * (innerWidth < 760 ? 0.8 : 1));
 
+        // Runs once, just before the element scrolls into view.
+        const nearView = (el, run) =>
+          new IntersectionObserver(
+            (seen, watch) => {
+              if (!seen.some((s) => s.isIntersecting)) return;
+              watch.disconnect();
+              run();
+            },
+            { rootMargin: '300px' },
+          ).observe(el);
+
+        // A small bed that repeats without a seam. The loose seeds hide the repeat.
+        function bedTile(kind, len) {
+          const T = Math.round(len * 6),
+            tile = document.createElement('canvas'),
+            g = tile.getContext('2d'),
+            set = sprites(kind, len);
+          tile.width = tile.height = T;
+          const total = Math.ceil(
+              ((T * T) / (len * len * GOODS[kind].area)) * 4.2,
+            ),
+            layer = Math.ceil(total / 3);
+          for (let n = 0; n < total; n++) {
+            if (n % layer === 0) {
+              g.fillStyle = n ? 'rgba(52,30,8,.26)' : 'rgb(58,36,12)';
+              g.fillRect(0, 0, T, T);
+            }
+            const s = set[(Math.random() * set.length) | 0],
+              x = Math.random() * T,
+              y = Math.random() * T;
+            for (const a of x + s.width > T ? [x, x - T] : [x])
+              for (const b of y + s.height > T ? [y, y - T] : [y])
+                g.drawImage(s, a, b);
+          }
+          return tile;
+        }
+
         function makeBed(canvas, ready) {
           let frame = 0,
-            kind = 'cumin';
+            kind = 'cumin',
+            lastW = 0,
+            lastH = 0;
           const ctx = canvas.getContext('2d');
           function pour(next, instant) {
             kind = next;
+            if (!lastW) return;
             cancelAnimationFrame(frame);
+            if (ready) {
+              ctx.fillStyle = ctx.createPattern(
+                bedTile(kind, seedLength(kind)),
+                'repeat',
+              );
+              ctx.fillRect(0, 0, canvas.width, canvas.height);
+              return;
+            }
             const { width: W, height: H } = canvas,
               len = seedLength(kind),
               set = sprites(kind, len);
@@ -1225,17 +1410,17 @@
               if (n < total) frame = requestAnimationFrame(add);
             })();
           }
-          let lastW = 0,
-            lastH = 0;
-          new ResizeObserver(() => {
+          const size = new ResizeObserver(() => {
             const w = Math.round(canvas.clientWidth * ratio),
               h = Math.round(canvas.clientHeight * ratio);
             if (!w || !h || (w === lastW && Math.abs(h - lastH) < 2)) return;
             const first = !lastW;
             canvas.width = lastW = w;
             canvas.height = lastH = h;
-            pour(kind, ready || !first);
-          }).observe(canvas);
+            pour(kind, !first);
+          });
+          if (ready) size.observe(canvas);
+          else nearView(canvas, () => size.observe(canvas));
           return pour;
         }
         makeBed($('hero-bed'), true);
@@ -1326,7 +1511,8 @@
           HIGH = 6;
         let shown = 0,
           goal = 0,
-          boxFrame = 0;
+          boxFrame = 0,
+          boxSeen = false;
 
         function drawBox() {
           const W = box.width,
@@ -1465,6 +1651,7 @@
         }
         function fillTo(level) {
           goal = level;
+          if (!boxSeen) return;
           if (still) {
             shown = goal;
             drawBox();
@@ -1479,12 +1666,17 @@
             boxFrame = done ? 0 : requestAnimationFrame(go);
           })();
         }
-        new ResizeObserver(() => {
+        const boxSize = new ResizeObserver(() => {
           const r = Math.min(devicePixelRatio || 1, 2);
           box.width = box.clientWidth * r;
           box.height = box.clientHeight * r;
           drawBox();
-        }).observe(box);
+        });
+        nearView(box, () => {
+          boxSeen = true;
+          boxSize.observe(box);
+          fillTo(goal);
+        });
 
         /* ---------- page state ---------- */
         const names = Object.keys(GOODS);

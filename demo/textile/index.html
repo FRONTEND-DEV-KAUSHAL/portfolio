@@ -42,7 +42,14 @@
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600&family=Rozha+One&display=swap"
+      media="print"
+      onload="this.media = 'all'"
     />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600&family=Rozha+One&display=swap"
+    /></noscript>
     <style>
       :root {
         --green: #0c3b2e;
@@ -870,6 +877,66 @@
         margin: 1rem 0 1.4rem;
         color: var(--soft);
       }
+      /* from the developer, not the made-up company */
+      .maker {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+        gap: 2rem clamp(2rem, 6vw, 6rem);
+        padding: clamp(3.5rem, 7vw, 6.5rem) var(--pad);
+        background: var(--sheet);
+        border-top: 6px solid var(--brass);
+      }
+      .maker h2 {
+        margin-bottom: 1.2rem;
+      }
+      .maker p {
+        color: var(--soft);
+        max-width: 34rem;
+      }
+      .maker .btn {
+        margin-top: 1.6rem;
+      }
+      .scores {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem 2.2rem;
+        margin: 2.4rem 0 0.9rem;
+      }
+      .scores div {
+        display: flex;
+        flex-direction: column-reverse;
+      }
+      .scores dd {
+        margin: 0;
+        font: 400 3.2rem/1 var(--display);
+        font-variant-numeric: lining-nums;
+      }
+      .maker .fine {
+        font-size: 0.95rem;
+      }
+      .maker ul {
+        list-style: none;
+        padding: 0;
+      }
+      .maker li {
+        padding: 1.1rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .maker li:first-child {
+        padding-top: 0;
+      }
+      .maker li b {
+        display: block;
+        font-size: 1.15em;
+      }
+      .maker li a {
+        font-weight: 600;
+      }
+      @media (max-width: 1000px) {
+        .maker {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
       footer {
         background: var(--deep);
         color: #d3dfd5;
@@ -917,6 +984,10 @@
       @media (max-width: 640px) {
         .top nav {
           display: none;
+        }
+        /* leaves room for the two-line note above and the fixed bar below */
+        .hero {
+          min-height: calc(100svh - 8rem - env(safe-area-inset-bottom));
         }
         .hero::after {
           background: linear-gradient(
@@ -987,8 +1058,10 @@
           background: var(--deep);
         }
         .bar a {
-          display: grid;
-          place-items: center;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 0.35em;
           min-height: 3.9rem;
           font-weight: 600;
           text-decoration: none;
@@ -1088,8 +1161,9 @@
   </head>
   <body>
     <p class="sample">
-      This is a sample website. The company is made up.
-      <a href="/services/">Get one for your business</a>
+      Sample website, made-up company.
+      <a href="#quality">Test its quality</a> or
+      <a href="/services/">get one for your business</a>
     </p>
 
     <header class="hero" id="top">
@@ -1331,6 +1405,73 @@
       </section>
     </main>
 
+    <aside class="maker" id="quality" aria-labelledby="q-title">
+      <div>
+        <h2 id="q-title">Test this website before you trust it</h2>
+        <p>
+          I am Kaushal Gohil, and I built this sample. Good work is easier to
+          check than to describe, so try these on your own phone. Then try them
+          on any other website you are comparing.
+        </p>
+        <a class="btn" href="/services/#compare">What you get for the price</a>
+        <dl class="scores">
+          <div>
+            <dt>Phone speed</dt>
+            <dd>99</dd>
+          </div>
+          <div>
+            <dt>Accessibility</dt>
+            <dd>100</dd>
+          </div>
+          <div>
+            <dt>Best practices</dt>
+            <dd>100</dd>
+          </div>
+        </dl>
+        <p class="fine">
+          Out of 100, from Google's Lighthouse test on 25 December 2026. Speed
+          changes a little each time, so this is the middle of five runs.
+          <a
+            href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.0xkaushal.dev%2Fdemo%2Ftextile%2F&amp;form_factor=mobile"
+            target="_blank"
+            rel="noopener"
+            >Run the test yourself</a
+          >. The search score will be low, because samples are kept out of
+          Google on purpose.
+        </p>
+      </div>
+      <ul>
+        <li>
+          <b>Open it on mobile data</b>
+          <p>
+            The page and its fonts are about 60 KB on a phone, less than most
+            single photos. Your own photos get compressed before they go up.
+          </p>
+        </li>
+        <li>
+          <b>Send an empty inquiry</b>
+          <p>
+            <a href="#inquiry">Press send with nothing filled in.</a> It tells
+            you what is missing, so you do not get blank messages.
+          </p>
+        </li>
+        <li>
+          <b>Add two fabrics, then read the message</b>
+          <p>
+            The names and metres are already written. You can quote without
+            asking the buyer again.
+          </p>
+        </li>
+        <li>
+          <b>Share one fabric</b>
+          <p>
+            <a href="#fabric-ajrakh">Open Ajrakh</a> and copy the link. Your
+            buyer lands on that fabric, not on the home page.
+          </p>
+        </li>
+      </ul>
+    </aside>
+
     <footer>
       <p>Vanaat Fabrics is a made-up company. All details here are samples.</p>
       <p>Website by <a href="/services/">Kaushal Gohil</a></p>
@@ -1393,10 +1534,12 @@
           TAU = Math.PI * 2;
 
         /* ---------- Fabric patterns, drawn in code: no image downloads ---------- */
+        // Kept out of graphics memory: copying back from there makes the page wait.
+        const inMemory = { willReadFrequently: true };
         const tile = (fn) => {
           const c = document.createElement('canvas');
           c.width = c.height = S;
-          fn(c.getContext('2d'));
+          fn(c.getContext('2d', inMemory));
           return c;
         };
         const rgb = (h) =>
@@ -1414,9 +1557,13 @@
               }
             g.putImageData(d, 0, 0);
           });
+        const known = [];
         const hash = (n) => {
-          const s = Math.sin(n * 127.1) * 43758.5453;
-          return s - Math.floor(s);
+          if (known[n] === undefined) {
+            const s = Math.sin(n * 127.1) * 43758.5453;
+            known[n] = s - Math.floor(s);
+          }
+          return known[n];
         };
         const fill = (g, c) => {
           g.fillStyle = c;
@@ -1676,6 +1823,26 @@
           return tiles[id];
         };
 
+        // Small drawing jobs run one at a time, so the page answers taps while it fills in.
+        const jobs = [];
+        const soon = (job) => {
+          if (jobs.push(job) === 1) setTimeout(nextJob, 60);
+        };
+        function nextJob() {
+          try {
+            jobs[0]();
+          } finally {
+            jobs.shift();
+            if (jobs.length) setTimeout(nextJob, 30);
+          }
+        }
+        const thumb = (b, id) => {
+          const c = document.createElement('canvas');
+          c.width = c.height = 200;
+          c.getContext('2d', inMemory).drawImage(getTile(id), 0, 0, 200, 200);
+          b.style.backgroundImage = `url(${c.toDataURL('image/jpeg', 0.8)})`;
+        };
+
         /* ---------- One small shader drapes any pattern as cloth ---------- */
         function Cloth(canvas) {
           const gl = canvas.getContext('webgl', {
@@ -1705,6 +1872,7 @@
               gl.compileShader(o);
               gl.attachShader(pr, o);
             }
+            gl.bindAttribLocation(pr, 0, 'a');
             gl.linkProgram(pr);
             if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return false;
             gl.useProgram(pr);
@@ -1715,9 +1883,6 @@
               gl.STATIC_DRAW,
             );
             gl.enableVertexAttribArray(0);
-            gl.bindAttribLocation(pr, 0, 'a');
-            gl.linkProgram(pr);
-            gl.useProgram(pr);
             gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
             const u = (k) => gl.getUniformLocation(pr, k);
             U = {
@@ -1809,7 +1974,7 @@
           b.dataset.id = id;
           b.type = 'button';
           b.setAttribute('aria-label', 'Show ' + names[id]);
-          b.style.backgroundImage = `url(${getTile(id).toDataURL('image/jpeg', 0.7)})`;
+          soon(() => thumb(b, id));
           b.onclick = () => show(id);
           $('#chips').append(b);
         });
@@ -1849,11 +2014,10 @@
         }
 
         /* Card and shade pictures use the same cloth, drawn once when they come near */
-        let workC = document.createElement('canvas'),
-          work = Cloth(workC);
+        let workC, work;
         function paint(c, src, sh, t, z) {
           const g = c.getContext('2d');
-          if (work?.lost()) {
+          if (!workC || work?.lost()) {
             workC = document.createElement('canvas');
             work = Cloth(workC);
           }
@@ -1877,12 +2041,14 @@
               near.unobserve(e.target);
               const id = e.target.dataset.id,
                 i = Object.keys(names).indexOf(id);
-              paint(
-                e.target.querySelector('canvas'),
-                getTile(id),
-                sheen[id],
-                11 + i * 7.3,
-                id === 'satin' ? 2.1 : 1.02,
+              soon(() =>
+                paint(
+                  e.target.querySelector('canvas'),
+                  getTile(id),
+                  sheen[id],
+                  11 + i * 7.3,
+                  id === 'satin' ? 2.1 : 1.02,
+                ),
               );
             }),
           { rootMargin: '500px' },
@@ -1904,10 +2070,21 @@
           ['Coffee brown', '#5a3423'],
           ['Off white', '#e6dfcd'],
         ];
-        let dye;
+        let dye,
+          dyeSeen = false;
+        const paintDye = () => paint($('#dyed'), solid(dye[1]), 0.75, 23, 2.3);
+        new IntersectionObserver(
+          (e, watch) => {
+            if (!e.some((x) => x.isIntersecting)) return;
+            watch.disconnect();
+            dyeSeen = true;
+            soon(paintDye);
+          },
+          { rootMargin: '500px' },
+        ).observe($('#dyed'));
         function setDye(i) {
           dye = dyes[i];
-          paint($('#dyed'), solid(dye[1]), 0.75, 23, 2.3);
+          if (dyeSeen) paintDye();
           $('#picked').textContent = dye[0];
           $$('#dyes button').forEach((b, k) =>
             b.setAttribute('aria-pressed', k === i),
@@ -2227,9 +2404,10 @@
             s.textContent = t;
             $(el).replaceChildren(s, names[around(d)]);
           }
-          $$('#v-dots button').forEach((b) =>
-            b.setAttribute('aria-current', b.dataset.id === id),
-          );
+          $$('#v-dots button').forEach((b) => {
+            if (!b.style.backgroundImage) soon(() => thumb(b, b.dataset.id));
+            b.setAttribute('aria-current', b.dataset.id === id);
+          });
           if (!view.open) {
             view.showModal();
             $('#v-scroll').focus({ preventScroll: true });
@@ -2300,7 +2478,6 @@
           b.type = 'button';
           b.dataset.id = id;
           b.setAttribute('aria-label', names[id]);
-          b.style.backgroundImage = `url(${getTile(id).toDataURL('image/jpeg', 0.7)})`;
           b.onclick = () => go(id);
           $('#v-dots').append(b);
         });

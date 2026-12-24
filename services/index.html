@@ -497,6 +497,29 @@
         display: block;
       }
 
+      /* questions to ask any developer */
+      .compare dl {
+        margin-top: 2.6rem;
+        border-top: 1px solid var(--rule);
+      }
+      .compare dl > div {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+        gap: 0.3rem clamp(1.5rem, 5vw, 5rem);
+        padding: 1.15rem 0 0.95rem;
+        border-bottom: 1px solid var(--rule);
+      }
+      .compare dt {
+        font-weight: 650;
+        font-size: 1.25rem;
+        line-height: 1.3;
+      }
+      .compare dd {
+        margin: 0;
+        color: var(--soft);
+        max-width: 42rem;
+      }
+
       /* custom software estimate */
       .calc {
         display: grid;
@@ -753,7 +776,8 @@
         }
         .ex,
         .calc,
-        .faq {
+        .faq,
+        .compare dl > div {
           grid-template-columns: minmax(0, 1fr);
         }
         .how ol {
@@ -1054,6 +1078,59 @@
         </div>
       </section>
 
+      <section class="compare" id="compare">
+        <h2>You will find cheaper websites</h2>
+        <p class="lead">
+          Some are fine. Before you choose anyone, including me, ask these six
+          questions. These are my answers.
+        </p>
+        <dl>
+          <div>
+            <dt>Whose name is the domain in?</dt>
+            <dd>
+              Yours. After the final payment the content and the code are yours
+              too, so you can leave me any time.
+            </dd>
+          </div>
+          <div>
+            <dt>Who do I call after it is live?</dt>
+            <dd>
+              Me. I build it and I answer the phone. Your work is not passed to
+              someone who has never seen it.
+            </dd>
+          </div>
+          <div>
+            <dt>Can I see it before I pay in full?</dt>
+            <dd>
+              Yes. You pay half to start, check it on a private link, and pay
+              the rest when you approve it.
+            </dd>
+          </div>
+          <div>
+            <dt>Is it a ready template?</dt>
+            <dd>
+              No. The design is made around what you sell. Open the two samples
+              above and see how different they are.
+            </dd>
+          </div>
+          <div>
+            <dt>What is tested before it goes live?</dt>
+            <dd>
+              Every inquiry button and every page, from small phones to large
+              screens.
+              <a href="/demo/textile/#quality">See a sample's test scores</a>.
+            </dd>
+          </div>
+          <div>
+            <dt>What will I pay next year?</dt>
+            <dd>
+              Your domain, and hosting if you need paid hosting. Both are in the
+              quote. Yearly care is ₹4,999 and optional.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
       <section id="software">
         <h2>Software made for how you work</h2>
         <p class="lead">
@@ -1279,6 +1356,7 @@
     </main>
     <footer>
       <p>Kaushal Gohil, Surat, Gujarat</p>
+      <p><a href="/blog/">Read my blog</a></p>
       <p>
         <a href="mailto:gohilkaushal16@gmail.com">gohilkaushal16@gmail.com</a>
       </p>
