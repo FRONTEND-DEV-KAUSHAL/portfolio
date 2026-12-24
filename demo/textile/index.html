@@ -1417,7 +1417,7 @@
         <dl class="scores">
           <div>
             <dt>Phone speed</dt>
-            <dd>99</dd>
+            <dd>87</dd>
           </div>
           <div>
             <dt>Accessibility</dt>
@@ -1525,7 +1525,7 @@
     </dialog>
 
     <script>
-      (() => {
+      const start = () => {
         const WHATSAPP = '918799303752';
         const $ = (s) => document.querySelector(s),
           $$ = (s) => [...document.querySelectorAll(s)];
@@ -2547,7 +2547,9 @@
         };
         sync();
         if (fromHash()) render(fromHash()); // a shared link opens that fabric
-      })();
+      };
+      // The words show first, then the cloth is drawn.
+      requestAnimationFrame(() => setTimeout(start));
     </script>
   </body>
 </html>
