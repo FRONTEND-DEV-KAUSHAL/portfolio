@@ -98,6 +98,12 @@ export default function Header() {
           </a>
           <a
             className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
+            href="/blog/"
+          >
+            Blog
+          </a>
+          <a
+            className="font-label-badge text-xs text-on-surface-variant hover:text-stroke-obsidian hover:bg-surface-lime border-[2px] border-transparent hover:border-stroke-obsidian hover:shadow-[2px_2px_0px_#0B0F19] px-2 xl:px-3 py-1 rounded-full transition-all font-bold"
             data-path="break-it"
             aria-current={active === 'break-it' ? 'location' : undefined}
             href="#break-it"
@@ -149,7 +155,9 @@ export default function Header() {
             >
               download
             </span>
-            <span>Download CV</span>
+            <span>
+              <span className="lg:hidden xl:inline">Download </span>CV
+            </span>
           </a>
 
           <button
@@ -205,13 +213,19 @@ export default function Header() {
           </a>
           <a
             className="px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"
+            href="/blog/"
+          >
+            BLOG
+          </a>
+          <a
+            className="px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"
             href="#break-it"
             onClick={() => setMenuOpen((open) => !open)}
           >
             PLAY
           </a>
           <a
-            className="px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"
+            className="col-span-full px-3 py-2 bg-canvas-cream hover:bg-surface-lime border-[2px] border-stroke-obsidian rounded font-headline-sm text-xs font-bold text-center shadow-[2px_2px_0px_#0B0F19]"
             href="#contact"
             onClick={() => setMenuOpen((open) => !open)}
           >

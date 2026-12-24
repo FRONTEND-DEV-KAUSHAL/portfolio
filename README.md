@@ -29,6 +29,21 @@ Deploy `dist/` to any static host. No backend or routing configuration needed.
 - `tailwind.config.js`: palette, typography, and spacing from the HTML.
 - `DESIGN.md`: original reference notes. The HTML's lime/violet palette takes precedence over the document's earlier yellow/lilac palette.
 
+## Write a blog post
+
+Add a Markdown file to `blog/posts/`. Its name becomes the address: `my-post.md` is served at `/blog/my-post/`. Start it with:
+
+```
+---
+title: The headline
+description: One or two sentences for the list, Google and link previews.
+date: 2026-12-25
+for: owners
+---
+```
+
+`for` is `owners` (business advice, ends with a WhatsApp button) or `build` (project notes). Optional: `code` for a GitHub link and `updated` for a later edit date. The list page and the sitemap update themselves on the next build.
+
 ## Content to finish before publishing
 
 Portfolio content reflects the supplied résumé: full-stack MERN/MEAN development, Surat location, work history, education, skills, and four selected projects. `Experience.jsx` holds work history and education. The CV controls download `public/kaushal-gohil-resume.pdf`.
